@@ -1,0 +1,2068 @@
+{
+  "targetMajor": 18,
+  "generatedFrom": "5.0.0",
+  "records": [
+    {
+      "name": "@angular-builders/custom-webpack",
+      "declaredRange": "^14.1.0",
+      "installedVersion": "14.1.0",
+      "angularAware": true,
+      "angularPeerRange": "^14.0.0",
+      "compilation": "no-angular-output",
+      "latestVersion": "22.0.1",
+      "compatibleVersion": "18.0.0",
+      "compatibleVersionPeerRange": "^18.0.0",
+      "verdict": "tooling-bump",
+      "notes": ["Build-time tooling: bump to 18.0.0 alongside the framework."]
+    },
+    {
+      "name": "@angular-devkit/build-angular",
+      "declaredRange": "^14.2.0",
+      "installedVersion": "14.2.10",
+      "angularAware": true,
+      "angularPeerRange": "^14.0.0",
+      "compilation": "angular-source-no-compiled-output",
+      "latestVersion": "22.1.4",
+      "compatibleVersion": "18.2.21",
+      "compatibleVersionPeerRange": "^18.0.0",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular-eslint/eslint-plugin",
+      "declaredRange": "^14.2.0",
+      "installedVersion": "14.4.0",
+      "angularAware": true,
+      "angularPeerRange": "14.4.0",
+      "compilation": "no-angular-output",
+      "latestVersion": "22.1.0",
+      "compatibleVersion": "18.4.3",
+      "compatibleVersionPeerRange": "18.4.3",
+      "verdict": "tooling-bump",
+      "notes": ["Build-time tooling: bump to 18.4.3 alongside the framework."]
+    },
+    {
+      "name": "@angular-eslint/eslint-plugin-template",
+      "declaredRange": "^14.2.0",
+      "installedVersion": "14.4.0",
+      "angularAware": true,
+      "angularPeerRange": "14.4.0",
+      "compilation": "no-angular-output",
+      "latestVersion": "22.1.0",
+      "compatibleVersion": "18.4.3",
+      "compatibleVersionPeerRange": "18.4.3",
+      "verdict": "tooling-bump",
+      "notes": ["Build-time tooling: bump to 18.4.3 alongside the framework."]
+    },
+    {
+      "name": "@angular-eslint/template-parser",
+      "declaredRange": "^14.2.0",
+      "installedVersion": "14.4.0",
+      "angularAware": true,
+      "angularPeerRange": "14.4.0",
+      "compilation": "no-angular-output",
+      "latestVersion": "22.1.0",
+      "compatibleVersion": "18.4.3",
+      "compatibleVersionPeerRange": "18.4.3",
+      "verdict": "tooling-bump",
+      "notes": ["Build-time tooling: bump to 18.4.3 alongside the framework."]
+    },
+    {
+      "name": "@angular/animations",
+      "declaredRange": "^14.2.7",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": "14.2.12",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "18.2.14",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/cdk",
+      "declaredRange": "^14.2.7",
+      "installedVersion": "14.2.7",
+      "angularAware": true,
+      "angularPeerRange": "^14.0.0 || ^15.0.0",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "^18.0.0 || ^19.0.0",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/cli",
+      "declaredRange": "^14.2.0",
+      "installedVersion": "14.2.10",
+      "angularAware": true,
+      "angularPeerRange": "0.1402.10",
+      "compilation": "no-angular-output",
+      "latestVersion": "22.1.4",
+      "compatibleVersion": "18.2.21",
+      "compatibleVersionPeerRange": "18.2.21",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/common",
+      "declaredRange": "^14.2.12",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": "14.2.12",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "18.2.14",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/compiler",
+      "declaredRange": "^14.2.12",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": "14.2.12",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "18.2.14",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/compiler-cli",
+      "declaredRange": "^14.2.0",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": "14.2.12",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "18.2.14",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/core",
+      "declaredRange": "^14.2.12",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": null,
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/forms",
+      "declaredRange": "^14.2.12",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": "14.2.12",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "18.2.14",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/language-service",
+      "declaredRange": "^14.2.0",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": null,
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/material",
+      "declaredRange": "^14.2.7",
+      "installedVersion": "14.2.7",
+      "angularAware": true,
+      "angularPeerRange": "^14.0.0 || ^15.0.0",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "^18.0.0 || ^19.0.0",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/platform-browser",
+      "declaredRange": "^14.2.12",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": "14.2.12",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "18.2.14",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/platform-browser-dynamic",
+      "declaredRange": "^14.2.12",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": "14.2.12",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "18.2.14",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@angular/router",
+      "declaredRange": "^14.2.12",
+      "installedVersion": "14.2.12",
+      "angularAware": true,
+      "angularPeerRange": "14.2.12",
+      "compilation": "partial-ivy",
+      "latestVersion": "22.1.2",
+      "compatibleVersion": "18.2.14",
+      "compatibleVersionPeerRange": "18.2.14",
+      "verdict": "angular-first-party",
+      "notes": []
+    },
+    {
+      "name": "@commitlint/cli",
+      "declaredRange": "^16.2.1",
+      "installedVersion": "16.3.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@commitlint/config-angular",
+      "declaredRange": "^16.2.1",
+      "installedVersion": "16.3.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@commitlint/config-conventional",
+      "declaredRange": "^16.2.1",
+      "installedVersion": "16.2.4",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/banner",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/button",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/card",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/chips",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/data-table",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/icon-button",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/image-list",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-button",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-checkbox",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-circular-progress",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-dialog",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-drawer",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-formfield",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-icon",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-icon-button",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-linear-progress",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-list",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-radio",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-select",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-slider",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-snackbar",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-switch",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-tab",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-tab-bar",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-textarea",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-textfield",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-top-app-bar",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/mwc-top-app-bar-fixed",
+      "declaredRange": "^0.27.0",
+      "installedVersion": "0.27.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@material/tooltip",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@mdx-js/react",
+      "declaredRange": "^1.6.22",
+      "installedVersion": "1.6.22",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@ngx-translate/core",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.0.0",
+      "angularAware": true,
+      "angularPeerRange": ">=13.0.0",
+      "compilation": "partial-ivy",
+      "latestVersion": "18.0.0",
+      "compatibleVersion": "18.0.0",
+      "compatibleVersionPeerRange": ">=18",
+      "verdict": "upgrade",
+      "notes": ["Bump to 18.0.0 (peer >=18)."]
+    },
+    {
+      "name": "@ngx-translate/http-loader",
+      "declaredRange": "^7.0.0",
+      "installedVersion": "7.0.0",
+      "angularAware": true,
+      "angularPeerRange": ">=13.0.0",
+      "compilation": "no-angular-output",
+      "latestVersion": "18.0.0",
+      "compatibleVersion": "18.0.0",
+      "compatibleVersionPeerRange": ">=18",
+      "verdict": "upgrade",
+      "notes": ["Bump to 18.0.0 (peer >=18)."]
+    },
+    {
+      "name": "@nrwl/angular",
+      "declaredRange": "14.8.6",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": "~14.2.0",
+      "compilation": "partial-ivy",
+      "latestVersion": "9999.0.0",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/cli",
+      "declaredRange": "14.8.6",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "9999.0.0",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/cypress",
+      "declaredRange": "14.8.6",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "9999.0.0",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/eslint-plugin-nx",
+      "declaredRange": "14.8.6",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "999.9.9",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/jest",
+      "declaredRange": "14.8.6",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "9999.0.0",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/linter",
+      "declaredRange": "14.8.6",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "9999.0.0",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/nx-cloud",
+      "declaredRange": "latest",
+      "installedVersion": "15.2.0",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "19.1.3",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/tao",
+      "declaredRange": "14.8.6",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "9999.0.0",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/web",
+      "declaredRange": "^14.5.7",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": "9999.0.0",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@nrwl/workspace",
+      "declaredRange": "14.8.6",
+      "installedVersion": "14.8.6",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "angular-source-no-compiled-output",
+      "latestVersion": "9999.0.0",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "tooling-matrix",
+      "notes": [
+        "Ships Angular runtime code but declares no @angular/* peer range, so peer-range tooling reports it as unaffected.",
+        "Nx majors track Angular loosely and declare no @angular/* peer: pick the Nx release supporting Angular 18, migrate with `nx migrate`, and expect the @nrwl/* -> @nx/* rename."
+      ]
+    },
+    {
+      "name": "@playwright/test",
+      "declaredRange": "^1.49.1",
+      "installedVersion": "1.49.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@semantic-release/changelog",
+      "declaredRange": "^6.0.1",
+      "installedVersion": "6.0.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@semantic-release/exec",
+      "declaredRange": "^6.0.3",
+      "installedVersion": "6.0.3",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@semantic-release/git",
+      "declaredRange": "^10.0.1",
+      "installedVersion": "10.0.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/addon-a11y",
+      "declaredRange": "^6.5.15",
+      "installedVersion": "6.5.15",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/addon-actions",
+      "declaredRange": "^6.5.15",
+      "installedVersion": "6.5.15",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/addon-essentials",
+      "declaredRange": "^6.5.15",
+      "installedVersion": "6.5.15",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/addon-interactions",
+      "declaredRange": "^6.5.15",
+      "installedVersion": "6.5.15",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/addon-links",
+      "declaredRange": "^6.5.15",
+      "installedVersion": "6.5.15",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/addons",
+      "declaredRange": "^6.5.15",
+      "installedVersion": "6.5.15",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/builder-vite",
+      "declaredRange": "^0.3.0",
+      "installedVersion": "0.3.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/html",
+      "declaredRange": "^6.5.15",
+      "installedVersion": "6.5.15",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/testing-library",
+      "declaredRange": "^0.0.13",
+      "installedVersion": "0.0.13",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@storybook/theming",
+      "declaredRange": "^6.5.15",
+      "installedVersion": "6.5.15",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@types/echarts",
+      "declaredRange": "^4.9.13",
+      "installedVersion": "4.9.16",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@types/jasmine",
+      "declaredRange": "~3.5.0",
+      "installedVersion": "3.5.14",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@types/jest",
+      "declaredRange": "29.2.4",
+      "installedVersion": "29.2.4",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@types/jsdom",
+      "declaredRange": "^20.0.0",
+      "installedVersion": "20.0.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@types/node",
+      "declaredRange": "16.11.7",
+      "installedVersion": "16.11.7",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@types/showdown",
+      "declaredRange": "^1.9.4",
+      "installedVersion": "1.9.4",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@typescript-eslint/eslint-plugin",
+      "declaredRange": "~5.29.0",
+      "installedVersion": "5.29.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@typescript-eslint/parser",
+      "declaredRange": "~5.29.0",
+      "installedVersion": "5.29.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "@vitest/coverage-c8",
+      "declaredRange": "^0.27.2",
+      "installedVersion": "0.27.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "anysort",
+      "declaredRange": "^2.0.0",
+      "installedVersion": "2.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "autoprefixer",
+      "declaredRange": "^10.4.0",
+      "installedVersion": "10.4.13",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "chromatic",
+      "declaredRange": "^6.8.0",
+      "installedVersion": "6.14.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "css-loader",
+      "declaredRange": "^6.7.1",
+      "installedVersion": "6.7.3",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "cypress",
+      "declaredRange": "^9.1.0",
+      "installedVersion": "9.7.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "easymde",
+      "declaredRange": "^2.16.1",
+      "installedVersion": "2.18.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "echarts",
+      "declaredRange": "^5.3.0",
+      "installedVersion": "5.4.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "echarts-wordcloud",
+      "declaredRange": "^2.0.0",
+      "installedVersion": "2.1.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "eslint",
+      "declaredRange": "~8.7.0",
+      "installedVersion": "8.7.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "eslint-config-prettier",
+      "declaredRange": "8.1.0",
+      "installedVersion": "8.1.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "eslint-plugin-cypress",
+      "declaredRange": "^2.10.3",
+      "installedVersion": "2.12.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "eslint-plugin-rxjs",
+      "declaredRange": "^5.0.2",
+      "installedVersion": "5.0.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "eslint-plugin-rxjs-angular",
+      "declaredRange": "^2.0.0",
+      "installedVersion": "2.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "eslint-plugin-storybook",
+      "declaredRange": "^0.6.8",
+      "installedVersion": "0.6.8",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "highlight.js",
+      "declaredRange": "^11.4.0",
+      "installedVersion": "11.7.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "husky",
+      "declaredRange": "^7.0.4",
+      "installedVersion": "7.0.4",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "jasmine-core",
+      "declaredRange": "~3.8.0",
+      "installedVersion": "3.8.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "jasmine-spec-reporter",
+      "declaredRange": "~5.0.0",
+      "installedVersion": "5.0.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "jest",
+      "declaredRange": "^28.0.0",
+      "installedVersion": "28.1.3",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "jest-esm-transformer",
+      "declaredRange": "^1.0.0",
+      "installedVersion": "1.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "jest-preset-angular",
+      "declaredRange": "12.2.3",
+      "installedVersion": "12.2.3",
+      "angularAware": true,
+      "angularPeerRange": ">=12.2.16 <16.0.0",
+      "compilation": "no-angular-output",
+      "latestVersion": "17.0.0",
+      "compatibleVersion": "15.0.3",
+      "compatibleVersionPeerRange": ">=18.0.0 <21.0.0",
+      "verdict": "upgrade",
+      "notes": ["Bump to 15.0.3 (peer >=18.0.0 <21.0.0)."]
+    },
+    {
+      "name": "karma",
+      "declaredRange": "~6.3.16",
+      "installedVersion": "6.3.20",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "karma-chrome-launcher",
+      "declaredRange": "~3.1.0",
+      "installedVersion": "3.1.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "karma-coverage-istanbul-reporter",
+      "declaredRange": "~3.0.2",
+      "installedVersion": "3.0.3",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "karma-jasmine",
+      "declaredRange": "~4.0.0",
+      "installedVersion": "4.0.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "karma-jasmine-html-reporter",
+      "declaredRange": "^1.5.0",
+      "installedVersion": "1.7.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "lit",
+      "declaredRange": "^2.2.8",
+      "installedVersion": "2.5.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "monaco-editor",
+      "declaredRange": "^0.34.1",
+      "installedVersion": "0.34.1",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "partial-ivy",
+      "latestVersion": "0.56.0",
+      "compatibleVersion": "0.56.0",
+      "compatibleVersionPeerRange": null,
+      "verdict": "upgrade",
+      "notes": [
+        "Ships Angular runtime code but declares no @angular/* peer range, so peer-range tooling reports it as unaffected.",
+        "Bump to 0.56.0 (peer unconstrained)."
+      ]
+    },
+    {
+      "name": "monaco-editor-webpack-plugin",
+      "declaredRange": "^7.0.1",
+      "installedVersion": "7.0.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "ng-gapi",
+      "declaredRange": "^0.0.94",
+      "installedVersion": "0.0.94",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "view-engine-ngcc-processed",
+      "latestVersion": "0.0.94",
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "hard-blocker",
+      "notes": [
+        "Ships Angular runtime code but declares no @angular/* peer range, so peer-range tooling reports it as unaffected.",
+        "Published as View Engine and only usable here because ngcc recompiled it in node_modules (`__processed_by_ivy_ngcc__`). Angular 16 removed ngcc, so this cannot be consumed by Angular >= 16 without recompiling from source.",
+        "Latest published version is 0.0.94; escalate to the vendor, check whether the Angular wrapper can be dropped for the plain JS core, fork/recompile if source rights exist, isolate the feature, or replace the dependency."
+      ]
+    },
+    {
+      "name": "ng-packagr",
+      "declaredRange": "^14.0.0",
+      "installedVersion": "14.2.2",
+      "angularAware": true,
+      "angularPeerRange": "^14.0.0 || ^14.0.0-next || ^14.2.0-next",
+      "compilation": "no-angular-output",
+      "latestVersion": "22.1.1",
+      "compatibleVersion": "18.2.1",
+      "compatibleVersionPeerRange": "^18.0.0 || ^18.2.0-next.0",
+      "verdict": "tooling-bump",
+      "notes": ["Build-time tooling: bump to 18.2.1 alongside the framework."]
+    },
+    {
+      "name": "postcss-preset-env",
+      "declaredRange": "^6.7.0",
+      "installedVersion": "6.7.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "postcss-scss",
+      "declaredRange": "^4.0.3",
+      "installedVersion": "4.0.6",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "prettier",
+      "declaredRange": "^2.5.1",
+      "installedVersion": "2.8.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "pretty-quick",
+      "declaredRange": "^3.1.3",
+      "installedVersion": "3.1.3",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "react",
+      "declaredRange": "^17.0.2",
+      "installedVersion": "17.0.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "react-dom",
+      "declaredRange": "^17.0.2",
+      "installedVersion": "17.0.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "rxjs",
+      "declaredRange": "^7.4.0",
+      "installedVersion": "7.8.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "sass",
+      "declaredRange": "^1.50.0",
+      "installedVersion": "1.57.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "shepherd.js",
+      "declaredRange": "^9.0.0",
+      "installedVersion": "9.1.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "showdown",
+      "declaredRange": "^2.0.3",
+      "installedVersion": "2.1.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "skeleton-elements",
+      "declaredRange": "^3.4.0",
+      "installedVersion": "3.5.0",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "full-ivy",
+      "latestVersion": "4.0.1",
+      "compatibleVersion": "4.0.1",
+      "compatibleVersionPeerRange": null,
+      "verdict": "upgrade",
+      "notes": [
+        "Ships Angular runtime code but declares no @angular/* peer range, so peer-range tooling reports it as unaffected.",
+        "Bump to 4.0.1 (peer unconstrained)."
+      ]
+    },
+    {
+      "name": "storybook-dark-mode",
+      "declaredRange": "2.0.5",
+      "installedVersion": "2.0.5",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "style-dictionary",
+      "declaredRange": "^3.7.0",
+      "installedVersion": "3.7.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "stylelint",
+      "declaredRange": "^14.5.3",
+      "installedVersion": "14.16.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "stylelint-config-prettier",
+      "declaredRange": "^9.0.3",
+      "installedVersion": "9.0.4",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "stylelint-config-standard",
+      "declaredRange": "^25.0.0",
+      "installedVersion": "25.0.0",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "tailwindcss",
+      "declaredRange": "^3.0.2",
+      "installedVersion": "3.2.4",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "ts-jest",
+      "declaredRange": "^28.0.0",
+      "installedVersion": "28.0.8",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "tslib",
+      "declaredRange": "^2.0.0",
+      "installedVersion": "2.4.1",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "typescript",
+      "declaredRange": "~4.6.2",
+      "installedVersion": "4.6.4",
+      "angularAware": true,
+      "angularPeerRange": null,
+      "compilation": "partial-ivy",
+      "latestVersion": "7.0.2",
+      "compatibleVersion": "7.0.2",
+      "compatibleVersionPeerRange": null,
+      "verdict": "upgrade",
+      "notes": [
+        "Ships Angular runtime code but declares no @angular/* peer range, so peer-range tooling reports it as unaffected.",
+        "Bump to 7.0.2 (peer unconstrained)."
+      ]
+    },
+    {
+      "name": "vite",
+      "declaredRange": "^4.0.4",
+      "installedVersion": "4.0.4",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "vitest",
+      "declaredRange": "^0.27.2",
+      "installedVersion": "0.27.2",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    },
+    {
+      "name": "zone.js",
+      "declaredRange": "~0.11.4",
+      "installedVersion": "0.11.8",
+      "angularAware": false,
+      "angularPeerRange": null,
+      "compilation": "no-angular-output",
+      "latestVersion": null,
+      "compatibleVersion": null,
+      "compatibleVersionPeerRange": null,
+      "verdict": "not-angular-aware",
+      "notes": [
+        "No @angular/* peer or runtime dependency; Angular major is irrelevant."
+      ]
+    }
+  ]
+}

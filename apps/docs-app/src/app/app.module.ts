@@ -51,6 +51,13 @@ import { HomeComponent } from './components/home/home.component';
 import { ToolbarModule } from './components/toolbar/toolbar.module';
 import { CovalentLayoutModule } from '@covalent/core/layout';
 import { CovalentFileModule } from '@covalent/core/file';
+import { GoogleApiModule, NG_GAPI_CONFIG, NgGapiClientConfig } from 'ng-gapi';
+
+const ssoClientConfig: NgGapiClientConfig = {
+  client_id: 'covalent-docs-app.apps.googleusercontent.com',
+  discoveryDocs: [],
+  scope: 'profile email',
+};
 @NgModule({
   declarations: [DocsAppComponent, HomeComponent], // directives, components, and pipes owned by this NgModule
   imports: [
@@ -88,6 +95,11 @@ import { CovalentFileModule } from '@covalent/core/file';
     ContentContainerModule,
     appRoutes,
     CovalentFileModule,
+    /** Third-party identity SDK (View Engine build) */
+    GoogleApiModule.forRoot({
+      provide: NG_GAPI_CONFIG,
+      useValue: ssoClientConfig,
+    }),
   ], // modules needed to run this module
   providers: [
     appRoutingProviders,
