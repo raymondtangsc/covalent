@@ -1,0 +1,23 @@
+{
+  "root": "apps/docs-app-visual",
+  "sourceRoot": "apps/docs-app-visual/src",
+  "projectType": "application",
+  "targets": {
+    "e2e": {
+      "executor": "@nrwl/workspace:run-commands",
+      "options": {
+        "command": "npx playwright test -c apps/docs-app-visual/playwright.config.ts",
+        "cwd": "."
+      }
+    },
+    "e2e-update-baselines": {
+      "executor": "@nrwl/workspace:run-commands",
+      "options": {
+        "command": "npx playwright test -c apps/docs-app-visual/playwright.config.ts --update-snapshots",
+        "cwd": "."
+      }
+    }
+  },
+  "tags": [],
+  "implicitDependencies": ["docs-app"]
+}

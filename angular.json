@@ -11,6 +11,7 @@
     "coding-standards": "libs/coding-standards",
     "components": "libs/components",
     "docs-app": "apps/docs-app",
+    "docs-app-visual": "apps/docs-app-visual",
     "docs-e2e": "apps/docs-e2e",
     "markdown": "libs/markdown",
     "markdown-flavored": "libs/markdown-flavored",
