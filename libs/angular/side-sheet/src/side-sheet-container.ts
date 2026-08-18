@@ -82,8 +82,12 @@ export abstract class _CovalentSideSheetContainerBase extends BasePortalOutlet {
    */
   _closeInteractionType: FocusOrigin | null = null;
 
-  /** ID of the element that should be considered as the side-sheet's label. */
-  _ariaLabelledBy: string | null;
+  /**
+   * IDs of the elements that should be considered as the side-sheet's label, in the order the
+   * title directives registered them. Mirrors `MatDialog`, whose title directive pushes onto the
+   * queue on init and splices itself out on destroy.
+   */
+  _ariaLabelledByQueue: string[] = [];
 
   /** ID for the container DOM element. */
   _id!: string;
@@ -98,7 +102,9 @@ export abstract class _CovalentSideSheetContainerBase extends BasePortalOutlet {
     private _focusMonitor?: FocusMonitor
   ) {
     super();
-    this._ariaLabelledBy = _config.ariaLabelledBy || null;
+    if (_config.ariaLabelledBy) {
+      this._ariaLabelledByQueue.push(_config.ariaLabelledBy);
+    }
     this._document = _document;
   }
 
@@ -261,9 +267,11 @@ export class CovalentSideSheetContainerComponent extends _CovalentSideSheetConta
   @HostBinding('aria-modal') arialModal = true;
   @HostBinding('id') idAttr = this._id;
   @HostBinding('attr.role') roleAttr = this._config.role;
-  @HostBinding('attr.aria-labelledby') arialLabelByAttr = this._config.ariaLabel
-    ? null
-    : this._ariaLabelledBy;
+  // A getter, not an initialized field: the queue is populated by the title directive after the
+  // container is constructed, so the binding has to be re-evaluated on every change detection.
+  @HostBinding('attr.aria-labelledby') get arialLabelByAttr(): string | null {
+    return this._config.ariaLabel ? null : this._ariaLabelledByQueue[0] ?? null;
+  }
   @HostBinding('attr.aria-describedby') arialDescribeByAttr =
     this._config.ariaDescribedBy || null;
   @HostBinding('attr.aria-label') arialLabelAttr = this._config.ariaLabel;
