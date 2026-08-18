@@ -23,6 +23,7 @@ import {
 } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import prettier from 'prettier';
 import semver from 'semver';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
@@ -523,25 +524,33 @@ const records = await mapLimit(names, concurrency, (name) =>
   auditPackage(name, declared[name])
 );
 
+/**
+ * Write generated output through the workspace prettier config, so re-running the
+ * audit produces a diff only when the findings changed rather than on whitespace.
+ */
+function writeFormatted(relativePath, contents) {
+  const path = resolve(ROOT, relativePath);
+  const options = prettier.resolveConfig.sync(path) ?? {};
+  writeFileSync(
+    path,
+    prettier.format(contents, { ...options, filepath: path })
+  );
+  console.error(`wrote ${relativePath}`);
+}
+
 const markdown = toMarkdown(records);
 
 if (markdownOut) {
-  writeFileSync(resolve(ROOT, markdownOut), markdown);
-  console.error(`wrote ${markdownOut}`);
+  writeFormatted(markdownOut, markdown);
 } else {
   console.log(markdown);
 }
 
 if (jsonOut) {
-  writeFileSync(
-    resolve(ROOT, jsonOut),
-    JSON.stringify(
-      { targetMajor, generatedFrom: rootPkg.version, records },
-      null,
-      2
-    )
+  writeFormatted(
+    jsonOut,
+    JSON.stringify({ targetMajor, generatedFrom: rootPkg.version, records })
   );
-  console.error(`wrote ${jsonOut}`);
 }
 
 // Non-zero exit so CI can gate on "no dependency is a View Engine dead end".
