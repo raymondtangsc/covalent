@@ -2,7 +2,7 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule, Routes } from '@angular/router';
 import { MatIconModule } from '@angular/material/icon';
-import { MatLegacyListModule as MatListModule } from '@angular/material/legacy-list';
+import { MatListModule } from '@angular/material/list';
 import { CovalentUserProfileModule } from '@covalent/core/user-profile';
 import { ComponentDetailsModule } from '../../../../components/shared/component-details/component-details.module';
 import { setComponentRoutes } from '../../../../content/components/components';

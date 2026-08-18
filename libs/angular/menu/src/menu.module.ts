@@ -2,7 +2,7 @@ import { Type } from '@angular/core';
 import { NgModule } from '@angular/core';
 
 import { CommonModule } from '@angular/common';
-import { MatLegacyMenuModule as MatMenuModule } from '@angular/material/legacy-menu';
+import { MatMenuModule } from '@angular/material/menu';
 import { MatDividerModule } from '@angular/material/divider';
 
 import { TdMenuComponent } from './menu.component';

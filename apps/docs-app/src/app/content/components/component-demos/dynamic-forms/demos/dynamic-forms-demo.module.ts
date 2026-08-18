@@ -1,8 +1,8 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
-import { MatLegacyButtonModule as MatButtonModule } from '@angular/material/legacy-button';
-import { MatLegacyCardModule as MatCardModule } from '@angular/material/legacy-card';
+import { MatButtonModule } from '@angular/material/button';
+import { MatCardModule } from '@angular/material/card';
 import { MatDividerModule } from '@angular/material/divider';
 import { DynamicFormsDemoArrayComponent } from './dynamic-forms-demo-array/dynamic-forms-demo-array.component';
 import { DynamicFormsDemoTextComponent } from './dynamic-forms-demo-text/dynamic-forms-demo-text.component';

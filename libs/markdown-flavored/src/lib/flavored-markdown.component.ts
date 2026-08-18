@@ -23,9 +23,9 @@ import {
   OnDestroy,
 } from '@angular/core';
 
-import { MatLegacyCheckbox as MatCheckbox } from '@angular/material/legacy-checkbox';
+import { MatCheckbox } from '@angular/material/checkbox';
 import { MatSort } from '@angular/material/sort';
-import { MatLegacyTableDataSource as MatTableDataSource } from '@angular/material/legacy-table';
+import { MatTableDataSource } from '@angular/material/table';
 import { Subject } from 'rxjs';
 import { takeUntil } from 'rxjs/operators';
 
@@ -408,7 +408,7 @@ export class TdFlavoredMarkdownComponent
         this._renderer.setProperty(
           (<HTMLElement>(
             componentRef.instance._elementRef.nativeElement
-          )).getElementsByClassName('mat-checkbox-label')[0],
+          )).getElementsByClassName('mdc-label')[0],
           'innerHTML',
           label
         );

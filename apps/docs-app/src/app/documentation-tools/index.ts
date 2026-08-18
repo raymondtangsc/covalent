@@ -1,7 +1,7 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
-import { MatLegacyCardModule as MatCardModule } from '@angular/material/legacy-card';
+import { MatCardModule } from '@angular/material/card';
 
 import { CovalentFlavoredMarkdownModule } from '@covalent/flavored-markdown';
 import { TdReadmeLoaderComponent } from './readme-loader/readme-loader.component';

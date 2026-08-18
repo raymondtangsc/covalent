@@ -21,9 +21,12 @@ export class TdDynamicSliderComponent {
 
   max?: number;
 
+  _focused = false;
+
   constructor(private _changeDetectorRef: ChangeDetectorRef) {}
 
   _handleBlur(): void {
+    this._focused = false;
     setTimeout(() => {
       this._changeDetectorRef.markForCheck();
     });

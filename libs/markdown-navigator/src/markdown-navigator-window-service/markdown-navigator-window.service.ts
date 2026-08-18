@@ -6,10 +6,10 @@ import {
   Type,
 } from '@angular/core';
 import {
-  MatLegacyDialogRef as MatDialogRef,
-  MatLegacyDialogConfig as MatDialogConfig,
-  LegacyDialogPosition as DialogPosition,
-} from '@angular/material/legacy-dialog';
+  MatDialogRef,
+  MatDialogConfig,
+  DialogPosition,
+} from '@angular/material/dialog';
 import { ThemePalette } from '@angular/material/core';
 import {
   TdMarkdownNavigatorWindowComponent,

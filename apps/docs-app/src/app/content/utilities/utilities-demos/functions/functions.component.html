@@ -1,12 +1,15 @@
 <section class="push-bottom-xl">
-  <h1 class="push-bottom-sm mat-display-1">Functions</h1>
+  <h1 class="push-bottom-sm mat-headline-4">Functions</h1>
 
   <p class="tc-grey-600 push-bottom-md">
     Helpful functions for common interactions.
   </p>
 </section>
 
-<mat-card class="push-bottom-lg mat-elevation-z0 bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="push-bottom-lg mat-elevation-z0 bgc-grey-50 push-none"
+>
   <mat-card-title>Clipboard</mat-card-title>
   <mat-card-subtitle class="push-bottom-none"
     >Clipboard function.</mat-card-subtitle
@@ -15,7 +18,7 @@
     <mat-tab-group mat-stretch-tabs dynamicHeight>
       <mat-tab>
         <ng-template matTabLabel>Demo</ng-template>
-        <h3 class="mat-title">copyToClipboard</h3>
+        <h3 class="mat-headline-6">copyToClipboard</h3>
         <p>
           Assign a text value to the system clipboard. Note: Due to browser
           security restrictions, the copy will only succeed if this method is
@@ -57,7 +60,10 @@
     </mat-tab-group>
   </mat-card-content>
 </mat-card>
-<mat-card class="push-bottom-lg mat-elevation-z0 bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="push-bottom-lg mat-elevation-z0 bgc-grey-50 push-none"
+>
   <mat-card-title>Convert</mat-card-title>
   <mat-card-subtitle class="push-bottom-none"
     >Type conversion functions.</mat-card-subtitle
@@ -66,7 +72,7 @@
     <mat-tab-group mat-stretch-tabs dynamicHeight>
       <mat-tab>
         <ng-template matTabLabel>Demo</ng-template>
-        <h3 class="mat-title">convertCSVToJSON</h3>
+        <h3 class="mat-headline-6">convertCSVToJSON</h3>
         <p>
           Conversion function that takes a CSV representation of objects and
           converts them to JSON. The first row in the input must be the object
@@ -85,7 +91,7 @@
         </button>
         <h4>Output JSON:</h4>
         <td-highlight [content]="jsonOutput"></td-highlight>
-        <h3 class="mat-title pad-top-xl">convertObjectsToCSV</h3>
+        <h3 class="mat-headline-6 pad-top-xl">convertObjectsToCSV</h3>
         <p>
           Conversion function that takes an array of objects and converts them
           to CSV format. Custom key and line separators can be specified.
@@ -117,7 +123,10 @@
     </mat-tab-group>
   </mat-card-content>
 </mat-card>
-<mat-card class="push-bottom-lg mat-elevation-z0 bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="push-bottom-lg mat-elevation-z0 bgc-grey-50 push-none"
+>
   <mat-card-title>Download</mat-card-title>
   <mat-card-subtitle class="push-bottom-none"
     >Content download functions.</mat-card-subtitle
@@ -126,7 +135,7 @@
     <mat-tab-group mat-stretch-tabs dynamicHeight>
       <mat-tab>
         <ng-template matTabLabel>Demo</ng-template>
-        <h3 class="mat-title">downloadCSV</h3>
+        <h3 class="mat-headline-6">downloadCSV</h3>
         <p>
           Download CSV content to the specified file with .csv extension
           appended to the provided base file name.
@@ -141,7 +150,7 @@
         >
           Download CSV
         </button>
-        <h3 class="mat-title pad-top-lg">downloadJSON</h3>
+        <h3 class="mat-headline-6 pad-top-lg">downloadJSON</h3>
         <p>
           Download JSON content to the specified file with .json extension
           appended to the provided base file name.
@@ -156,7 +165,7 @@
         >
           Download JSON
         </button>
-        <h3 class="mat-title pad-top-lg">downloadObjectsToCSV</h3>
+        <h3 class="mat-headline-6 pad-top-lg">downloadObjectsToCSV</h3>
         <p>
           Convert objects to CSV format and download to file with .csv extension
           appended to the provided base file name. Custom key separator and line
@@ -172,7 +181,7 @@
         >
           Download To CSV
         </button>
-        <h3 class="mat-title pad-top-lg">downloadObjectsToJSON</h3>
+        <h3 class="mat-headline-6 pad-top-lg">downloadObjectsToJSON</h3>
         <p>
           Convert objects to JSON format and download to file with .json
           extension appended to the provided base file name.
@@ -187,7 +196,7 @@
         >
           Download To JSON
         </button>
-        <h3 class="mat-title pad-top-lg">download</h3>
+        <h3 class="mat-headline-6 pad-top-lg">download</h3>
         <p>
           Download string content to the specified file with desired mime type.
         </p>
@@ -245,7 +254,10 @@
     </mat-tab-group>
   </mat-card-content>
 </mat-card>
-<mat-card class="push-bottom-lg mat-elevation-z0 bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="push-bottom-lg mat-elevation-z0 bgc-grey-50 push-none"
+>
   <mat-card-title>File</mat-card-title>
   <mat-card-subtitle class="push-bottom-none"
     >File handling functions.</mat-card-subtitle
@@ -254,7 +266,7 @@
     <mat-tab-group mat-stretch-tabs dynamicHeight>
       <mat-tab>
         <ng-template matTabLabel>Demo</ng-template>
-        <h3 class="mat-title">readFile</h3>
+        <h3 class="mat-headline-6">readFile</h3>
         <p>
           Read file as UTF-8 text. Return string contents on read completion.
         </p>

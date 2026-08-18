@@ -3,6 +3,9 @@
 }
 
 .component-card {
+  // The MDC card does not set a text color, so a card wrapped in a link would
+  // otherwise inherit the browser's default link color.
+  color: var(--mdc-theme-text-primary-on-background, rgba(0, 0, 0, 0.87));
   transition: all 0.3s cubic-bezier(0, 0, 0.2, 1);
   display: flex;
   height: 144px;

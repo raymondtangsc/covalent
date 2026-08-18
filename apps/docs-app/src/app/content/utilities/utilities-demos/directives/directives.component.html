@@ -1,11 +1,11 @@
 <section class="push-bottom-xl">
-  <h1 class="push-bottom-sm mat-display-1">Directives</h1>
+  <h1 class="push-bottom-sm mat-headline-4">Directives</h1>
 
   <p class="tc-grey-600 push-bottom-md">Core Covalent directives</p>
 </section>
 
 <section class="push-bottom-xxl">
-  <h3 class="push-bottom-sm mat-title">Setup</h3>
+  <h3 class="push-bottom-sm mat-headline-6">Setup</h3>
   <mat-divider></mat-divider>
   <p>Import the [CovalentCommonModule] in your NgModule:</p>
   <td-highlight codeLang="typescript">
@@ -23,6 +23,7 @@
 </section>
 
 <mat-card
+  appearance="outlined"
   tdFullScreen
   #tdFullScreen="tdFullScreen"
   class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none text-break"
@@ -32,7 +33,7 @@
   </mat-card-header>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       Use
       <code>tdFullScreen</code>
       directive on any element you want full screen.
@@ -100,11 +101,14 @@
   </mat-card-actions>
 </mat-card>
 
-<mat-card class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none"
+>
   <mat-card-title>Autotrim directive</mat-card-title>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       Use
       <code>tdAutoTrim</code>
       on an input to automatically trim the characters.

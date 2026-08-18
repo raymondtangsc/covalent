@@ -1,11 +1,11 @@
 <section class="push-bottom-xl">
-  <h1 class="push-bottom-sm mat-display-1">Pipes</h1>
+  <h1 class="push-bottom-sm mat-headline-4">Pipes</h1>
 
   <p class="tc-grey-600 push-bottom-md">Custom Angular pipes (filters).</p>
 </section>
 
 <section class="push-bottom-xxl">
-  <h3 class="push-bottom-sm mat-title">Setup</h3>
+  <h3 class="push-bottom-sm mat-headline-6">Setup</h3>
   <mat-divider></mat-divider>
   <p>Import the [CovalentCommonModule] in your NgModule:</p>
   <td-highlight codeLang="typescript">
@@ -25,11 +25,14 @@
   </a>
 </section>
 
-<mat-card class="mat-elevation-z0 bgc-grey-50 push-bottom-lg push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 bgc-grey-50 push-bottom-lg push-none"
+>
   <mat-card-title>Digits Conversion</mat-card-title>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       The
       <code>digits</code>
       pipe takes a number and converts the output to an appropriate numerical
@@ -45,7 +48,7 @@
         <p matLine>Converted: {{ log.digits | digits }}</p>
         <!-- output with precision aurgument -->
         <p *ngIf="log.precision" matLine>
-          With precision argument: {{ log.digits | digits: log.precision }}
+          With precision argument: {{ log.digits | digits : log.precision }}
         </p>
       </mat-list-item>
     </mat-list>
@@ -56,11 +59,14 @@
   </mat-card-content>
 </mat-card>
 
-<mat-card class="mat-elevation-z0 bgc-grey-50 push-bottom-lg push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 bgc-grey-50 push-bottom-lg push-none"
+>
   <mat-card-title>Byte Conversion</mat-card-title>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       The
       <code>bytes</code>
       pipe takes a number and converts the output to an appropriate base 1024
@@ -76,7 +82,7 @@
         <p matLine>Converted: {{ log.bytes | bytes }}</p>
         <!-- output with precision aurgument -->
         <p *ngIf="log.precision" matLine>
-          With precision argument: {{ log.bytes | bytes: log.precision }}
+          With precision argument: {{ log.bytes | bytes : log.precision }}
         </p>
       </mat-list-item>
     </mat-list>
@@ -87,11 +93,14 @@
   </mat-card-content>
 </mat-card>
 
-<mat-card class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none"
+>
   <mat-card-title>Decimal Bytes Conversion</mat-card-title>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       The
       <code>decimalBytes</code>
       pipe takes a number and converts the output to an appropriate base 1000
@@ -107,7 +116,8 @@
         <p matLine>Converted: {{ log.bytes | decimalBytes }}</p>
         <!-- output with precision aurgument -->
         <p *ngIf="log.precision" matLine>
-          With precision argument: {{ log.bytes | decimalBytes: log.precision }}
+          With precision argument:
+          {{ log.bytes | decimalBytes : log.precision }}
         </p>
       </mat-list-item>
     </mat-list>
@@ -118,11 +128,14 @@
   </mat-card-content>
 </mat-card>
 
-<mat-card class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none"
+>
   <mat-card-title>Time Ago</mat-card-title>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       The
       <code>timeAgo</code>
       pipe takes a string, number or Date timestamp (example:
@@ -133,7 +146,7 @@
       <mat-list-item *ngFor="let log of logs">
         <h3 matLine>
           Timestamp: {{ log.timestamp }} |
-          {{ log.timestamp | timeAgo: log.reference }}
+          {{ log.timestamp | timeAgo : log.reference }}
         </h3>
         <p *ngIf="log.reference" matLine>Reference: {{ log.reference }}</p>
       </mat-list-item>
@@ -145,11 +158,14 @@
   </mat-card-content>
 </mat-card>
 
-<mat-card class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none"
+>
   <mat-card-title>Time Until</mat-card-title>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       The
       <code>timeUntil</code>
       pipe takes a string, number or Date timestamp (example:
@@ -161,7 +177,7 @@
       <mat-list-item *ngFor="let log of logs">
         <h3 matLine>
           Timestamp: {{ log.expiration_date }} |
-          {{ log.expiration_date | timeUntil: log.reference }}
+          {{ log.expiration_date | timeUntil : log.reference }}
         </h3>
         <p *ngIf="log.reference" matLine>Reference: {{ log.reference }}</p>
       </mat-list-item>
@@ -173,11 +189,14 @@
   </mat-card-content>
 </mat-card>
 
-<mat-card class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none"
+>
   <mat-card-title>Time Difference</mat-card-title>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       The
       <code>timeDifference</code>
       pipe outputs the difference between two times. Strings, Numbers or Date
@@ -193,7 +212,7 @@
         </h3>
         <!-- output with timeDifference pipe -->
         <p matLine>
-          Difference: {{ log.timestamp | timeDifference: log.timestampend }}
+          Difference: {{ log.timestamp | timeDifference : log.timestampend }}
         </p>
         <!-- outputs the time difference relative to the current time -->
         <p matLine>
@@ -202,7 +221,7 @@
         </p>
       </mat-list-item>
     </mat-list>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       <strong>Note:</strong>
       Using this pipe without arguments outputs the time difference relative to
       the current time.
@@ -214,11 +233,14 @@
   </mat-card-content>
 </mat-card>
 
-<mat-card class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none"
+>
   <mat-card-title>Truncate</mat-card-title>
   <mat-divider></mat-divider>
   <mat-card-content>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       The
       <code>truncate</code>
       pipe limits a string to a specified
@@ -236,7 +258,7 @@
         <p matLine>
           Truncate with a length value of
           <code>{{ log.truncate_length }}</code>
-          : {{ log.text_value | truncate: log.truncate_length ?? 0 }}
+          : {{ log.text_value | truncate : log.truncate_length ?? 0 }}
         </p>
       </mat-list-item>
     </mat-list>
@@ -244,7 +266,7 @@
     <td-highlight codeLang="html">
       {{ truncateHtml1 }}
     </td-highlight>
-    <p class="mat-body-1">
+    <p class="mat-body-2">
       <strong>Note:</strong>
       If the last character in a returned output is a space, then that space is
       removed.
@@ -255,7 +277,10 @@
   </mat-card-content>
 </mat-card>
 
-<mat-card class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none">
+<mat-card
+  appearance="outlined"
+  class="mat-elevation-z0 push-bottom-lg bgc-grey-50 push-none"
+>
   <mat-card-title>Angular Pipes</mat-card-title>
   <mat-divider></mat-divider>
   <mat-nav-list>

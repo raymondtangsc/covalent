@@ -6,7 +6,7 @@ import {
   NgZone,
   OnDestroy,
 } from '@angular/core';
-import { MatLegacyDialogRef as MatDialogRef } from '@angular/material/legacy-dialog';
+import { MatDialogRef } from '@angular/material/dialog';
 import { LEFT_ARROW, RIGHT_ARROW } from '@angular/cdk/keycodes';
 import { fromEvent, Subject, takeUntil } from 'rxjs';
 

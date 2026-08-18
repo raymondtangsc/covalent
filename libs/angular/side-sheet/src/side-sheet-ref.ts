@@ -4,9 +4,9 @@ import { DialogRef } from '@angular/cdk/dialog';
 import { OverlayRef } from '@angular/cdk/overlay';
 import { BasePortalOutlet } from '@angular/cdk/portal';
 import {
-  MatLegacyDialogRef as MatDialogRef,
-  _MatLegacyDialogContainerBase as _MatDialogContainerBase,
-} from '@angular/material/legacy-dialog';
+  MatDialogRef,
+  _MatDialogContainerBase,
+} from '@angular/material/dialog';
 import { CovalentSideSheetConfig } from './side-sheet.config';
 
 // Counter for unique dialog ids.

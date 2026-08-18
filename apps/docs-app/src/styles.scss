@@ -30,8 +30,8 @@ $custom-toolbar-typography: mat-typography-config(
 //  If you don't need the default component typographies but still want the hierarchy styles,
 //  you can delete this line and instead use:
 //    `@include mat.legacy-typography-hierarchy($custom-typography);`
-@include mat.all-legacy-component-typographies($custom-typography);
-@include mat.legacy-core();
+@include mat.all-component-typographies($custom-typography);
+@include mat.core();
 
 // Setting the toolbar to the proper spec weight
 @include mat-toolbar-typography($custom-toolbar-typography);
@@ -71,7 +71,7 @@ $theme: mat-light-theme($primary, $accent, $warn);
 // Include theme styles for core and each component used in your app.
 // Alternatively, you can import and @include the theme mixins for each component
 // that you are using.
-@include mat.all-legacy-component-themes($theme);
+@include mat.all-component-themes($theme);
 @include covalent-theme($theme);
 @include covalent-markdown-theme($theme);
 @include covalent-highlight-theme(
@@ -90,7 +90,7 @@ $theme: mat-light-theme($primary, $accent, $warn);
   $accent-alt: mat-palette($td-slate, 700, 100, 900);
   $warn-alt: mat-palette($mat-red, 600, 200, 900);
   $theme-alt: mat-light-theme($primary-alt, $accent-alt, $warn-alt);
-  @include mat.all-legacy-component-themes($theme-alt);
+  @include mat.all-component-themes($theme-alt);
   @include covalent-theme($theme-alt);
 
   .tc-primary {
@@ -114,7 +114,7 @@ $theme: mat-light-theme($primary, $accent, $warn);
   }
 }
 
-body .mat-card {
+body .mat-mdc-card {
   border-radius: 8px;
 }
 
@@ -124,7 +124,7 @@ body .mat-card {
   $accent-dark: mat-palette($td-orange, 800, 200, 900);
   $warn-dark: mat-palette($mat-red, 600, 200, 900);
   $theme-dark: mat-dark-theme($primary-dark, $accent-dark, $warn-dark);
-  @include mat.all-legacy-component-themes($theme-dark);
+  @include mat.all-component-themes($theme-dark);
   @include covalent-theme($theme-dark);
   @include covalent-markdown-theme($theme-dark);
   @include covalent-flavored-markdown-theme($theme-dark);
@@ -161,7 +161,7 @@ body .mat-card {
   $accent-docs: mat-palette($mat-cyan, A400);
   $warn-docs: mat-palette($mat-red, 600);
   $theme-docs: mat-light-theme($primary-docs, $accent-docs, $warn-docs);
-  @include mat.all-legacy-component-themes($theme-docs);
+  @include mat.all-component-themes($theme-docs);
   @include covalent-theme($theme-docs);
 
   .tc-primary {
@@ -190,7 +190,7 @@ body .mat-card {
 
   $blue-orange: mat-light-theme($primary2, $accent2, $warn2);
 
-  @include mat.all-legacy-component-themes($blue-orange);
+  @include mat.all-component-themes($blue-orange);
   @include covalent-theme($blue-orange);
 }
 
@@ -201,7 +201,7 @@ body .mat-card {
 
   $blue-grey-deep-orange: mat-light-theme($primary3, $accent3, $warn3);
 
-  @include mat.all-legacy-component-themes($blue-grey-deep-orange);
+  @include mat.all-component-themes($blue-grey-deep-orange);
   @include covalent-theme($blue-grey-deep-orange);
 }
 

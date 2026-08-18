@@ -1,3 +1,10 @@
+// The MDC dialog surface has no padding of its own and only pads the elements
+// carrying Material's own dialog classes, so the wrapper owns the inset that the
+// legacy container used to provide.
+.td-dialog-wrapper {
+  padding: 24px;
+}
+
 .td-dialog-title {
   margin-top: 0;
   margin-bottom: 20px;
@@ -5,17 +12,6 @@
 
 .td-dialog-content {
   margin-bottom: 16px;
-}
-
-.td-dialog-actions {
-  position: relative;
-  top: 16px;
-  left: 16px;
-
-  ::ng-deep [dir='rtl'] & {
-    right: 16px;
-    left: auto;
-  }
 }
 
 :host {

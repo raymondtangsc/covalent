@@ -1,9 +1,9 @@
 import { Injectable, Inject, Renderer2, RendererFactory2 } from '@angular/core';
 import {
-  MatLegacyDialog as MatDialog,
-  MatLegacyDialogRef as MatDialogRef,
-  MatLegacyDialogConfig as MatDialogConfig,
-} from '@angular/material/legacy-dialog';
+  MatDialog,
+  MatDialogRef,
+  MatDialogConfig,
+} from '@angular/material/dialog';
 import { ComponentType } from '@angular/cdk/portal';
 
 import { TdAlertDialogComponent } from '../alert-dialog/alert-dialog.component';
@@ -12,6 +12,7 @@ import { TdPromptDialogComponent } from '../prompt-dialog/prompt-dialog.componen
 import { DragDrop, DragRef } from '@angular/cdk/drag-drop';
 import { DOCUMENT } from '@angular/common';
 import { Subject } from 'rxjs';
+import { getDialogElement } from '../dialog-element';
 
 export interface IDialogConfig extends MatDialogConfig {
   title?: string;
@@ -196,15 +197,19 @@ export class TdDialogService {
     const CDK_OVERLAY_CONTAINER_SELECTOR = '.cdk-overlay-container';
 
     matDialogRef.afterOpened().subscribe(() => {
-      const dialogElement: HTMLElement = <HTMLElement>(
-        this._document.getElementById(matDialogRef.id)
-      );
+      const dialogElement: HTMLElement = getDialogElement(matDialogRef);
       const draggableElement: DragRef =
         this._dragDrop.createDrag(dialogElement);
 
       if (draggableClass) {
-        const childComponent = dialogElement.firstElementChild;
-        this._renderer2.addClass(childComponent, draggableClass);
+        // The MDC dialog wraps the projected content in its own elements, so the
+        // component host has to come from the dialog ref rather than the DOM.
+        const childComponent: Element | null =
+          matDialogRef.componentRef?.location.nativeElement ??
+          dialogElement.firstElementChild;
+        if (childComponent) {
+          this._renderer2.addClass(childComponent, draggableClass);
+        }
       }
       if (dragHandleSelectors && dragHandleSelectors.length) {
         const dragHandles: Element[] = dragHandleSelectors.reduce(

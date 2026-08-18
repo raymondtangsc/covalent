@@ -567,7 +567,7 @@ body {
     position: relative;
     top: -2px;
     // Logo + title alignment
-    & + .mat-title,
+    & + .mat-headline-6,
     & + span {
       position: relative;
       top: 1px;
@@ -580,7 +580,7 @@ body {
   }
   // Spacing before logo in main toolbar
   .mat-toolbar {
-    .mat-icon-button + .mat-icon-logo,
+    .mat-mdc-icon-button + .mat-icon-logo,
     .mat-icon-button + span > .mat-icon-logo {
       margin-left: 10px;
     }
@@ -590,7 +590,7 @@ body {
     }
   }
   // Logo in card title alignment
-  .mat-card-title {
+  .mat-mdc-card-title {
     .mat-icon-logo {
       margin-right: 8px;
     }
@@ -610,18 +610,18 @@ body {
   // Active icon color in list nav
   .mat-drawer {
     mat-nav-list {
-      .mat-list-item {
+      .mat-mdc-list-item {
         &.active {
           font-weight: bold;
           color: mat-color($accent, darker) !important;
 
-          .mat-icon.mat-list-avatar {
+          .mat-icon.mat-mdc-list-item-avatar {
             background-color: mat-color($accent);
             color: mat-color($accent, default-contrast);
             fill: mat-color($accent, default-contrast);
           }
 
-          .mat-icon.mat-list-icon {
+          .mat-icon.mat-mdc-list-item-icon {
             color: mat-color($accent);
             fill: mat-color($accent);
           }
@@ -629,7 +629,7 @@ body {
       }
 
       &[dense] {
-        .mat-icon.mat-list-avatar {
+        .mat-icon.mat-mdc-list-item-avatar {
           min-width: 36px;
         }
       }

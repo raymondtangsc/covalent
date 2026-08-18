@@ -40,12 +40,12 @@
     padding: 16px 16px 0;
   }
 
-  .td-markdown-list > .mat-list {
+  .td-markdown-list > .mat-mdc-list {
     padding-top: 0;
   }
 
   td-flavored-markdown-loader {
-    ::ng-deep .mat-progress-bar {
+    ::ng-deep .mat-mdc-progress-bar {
       top: 0;
       left: 0;
       right: 0;

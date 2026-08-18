@@ -91,8 +91,9 @@ const defaultStepOptions: TourStep = {
   },
 };
 
-const MAT_ICON_BUTTON = 'mat-icon-button material-icons mat-button-base';
-const MAT_BUTTON = 'mat-button-base mat-button';
+const MAT_ICON_BUTTON =
+  'mat-mdc-icon-button mat-mdc-button-base mdc-icon-button material-icons';
+const MAT_BUTTON = 'mat-mdc-button mat-mdc-button-base mdc-button';
 const MAT_BUTTON_INVISIBLE = 'shepherd-void-button';
 
 export class CovalentGuidedTour extends TourButtonsActions {

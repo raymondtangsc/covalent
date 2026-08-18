@@ -25,9 +25,9 @@ import {
   TemplatePortal,
 } from '@angular/cdk/portal';
 import {
-  MAT_LEGACY_DIALOG_DATA as MAT_DIALOG_DATA,
-  MAT_LEGACY_DIALOG_DEFAULT_OPTIONS as MAT_DIALOG_DEFAULT_OPTIONS,
-} from '@angular/material/legacy-dialog';
+  MAT_DIALOG_DATA,
+  MAT_DIALOG_DEFAULT_OPTIONS,
+} from '@angular/material/dialog';
 import { AnimationCurves, AnimationDurations } from '@angular/material/core';
 import {
   CovalentSideSheetContainerComponent,

@@ -18,22 +18,20 @@ import {
 } from '../loading.component';
 
 describe('Directive: Loading', () => {
-  beforeEach(
-    waitForAsync(() => {
-      TestBed.configureTestingModule({
-        declarations: [
-          TdLoadingDefaultTestComponent,
-          TdLoadingBasicTestComponent,
-          TdLoadingDuplicationTestComponent,
-          TdLoadingStarUntilAsyncTestComponent,
-          TdLoadingNamedErrorStarUntilAsyncTestComponent,
-          TdLoadingBooleanTemplateUntilTestComponent,
-        ],
-        imports: [NoopAnimationsModule, CovalentLoadingModule],
-      });
-      TestBed.compileComponents();
-    })
-  );
+  beforeEach(waitForAsync(() => {
+    TestBed.configureTestingModule({
+      declarations: [
+        TdLoadingDefaultTestComponent,
+        TdLoadingBasicTestComponent,
+        TdLoadingDuplicationTestComponent,
+        TdLoadingStarUntilAsyncTestComponent,
+        TdLoadingNamedErrorStarUntilAsyncTestComponent,
+        TdLoadingBooleanTemplateUntilTestComponent,
+      ],
+      imports: [NoopAnimationsModule, CovalentLoadingModule],
+    });
+    TestBed.compileComponents();
+  }));
 
   it('should render a spinner, replace strategy, primary color by default', (done) => {
     inject([TdLoadingService], (loadingService: TdLoadingService) => {
@@ -258,32 +256,32 @@ describe('Directive: Loading', () => {
           loadingService.setValue('name', 20);
           fixture.detectChanges();
           expect(
-            fixture.debugElement
-              .query(By.css('mat-progress-bar'))
-              .componentInstance._primaryTransform()
-          ).toEqual({
-            transform: 'scale3d(0.2, 1, 1)',
-          });
+            (<HTMLElement>(
+              fixture.debugElement.query(
+                By.css('.mdc-linear-progress__primary-bar')
+              ).nativeElement
+            )).style.transform
+          ).toBe('scaleX(0.2)');
 
           loadingService.setValue('name', 50);
           fixture.detectChanges();
           expect(
-            fixture.debugElement
-              .query(By.css('mat-progress-bar'))
-              .componentInstance._primaryTransform()
-          ).toEqual({
-            transform: 'scale3d(0.5, 1, 1)',
-          });
+            (<HTMLElement>(
+              fixture.debugElement.query(
+                By.css('.mdc-linear-progress__primary-bar')
+              ).nativeElement
+            )).style.transform
+          ).toBe('scaleX(0.5)');
 
           loadingService.setValue('name', 100);
           fixture.detectChanges();
           expect(
-            fixture.debugElement
-              .query(By.css('mat-progress-bar'))
-              .componentInstance._primaryTransform()
-          ).toEqual({
-            transform: 'scale3d(1, 1, 1)',
-          });
+            (<HTMLElement>(
+              fixture.debugElement.query(
+                By.css('.mdc-linear-progress__primary-bar')
+              ).nativeElement
+            )).style.transform
+          ).toBe('scaleX(1)');
 
           loadingService.resolve('name');
           fixture.detectChanges();

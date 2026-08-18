@@ -22,8 +22,8 @@ import {
 } from '@angular/animations';
 import { NG_VALUE_ACCESSOR } from '@angular/forms';
 import { Dir } from '@angular/cdk/bidi';
-import { MatLegacyInput as MatInput } from '@angular/material/legacy-input';
-import { MatLegacyFormFieldAppearance as MatFormFieldAppearance } from '@angular/material/legacy-form-field';
+import { MatInput } from '@angular/material/input';
+import { MatFormFieldAppearance } from '@angular/material/form-field';
 import { fromEvent, Subject } from 'rxjs';
 import { debounceTime, skip, takeUntil } from 'rxjs/operators';
 import {
@@ -89,9 +89,10 @@ export class TdSearchInputComponent
 
   /**
    * appearance?: MatFormFieldAppearance
-   * Appearance style for the underlying input component.
+   * Appearance style for the underlying input component. Material 17 removed the
+   * `legacy` and `standard` appearances, so only `fill` and `outline` remain.
    */
-  @Input() appearance: MatFormFieldAppearance = 'legacy';
+  @Input() appearance: MatFormFieldAppearance = 'fill';
 
   /**
    * showUnderline?: boolean

@@ -1,5 +1,5 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { MatLegacyFormFieldAppearance as MatFormFieldAppearance } from '@angular/material/legacy-form-field';
+import { MatFormFieldAppearance } from '@angular/material/form-field';
 
 @Component({
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -8,13 +8,8 @@ import { MatLegacyFormFieldAppearance as MatFormFieldAppearance } from '@angular
   templateUrl: './search-demo-input.component.html',
 })
 export class SearchDemoInputComponent {
-  public appearanceOptions: MatFormFieldAppearance[] = [
-    'fill',
-    'legacy',
-    'outline',
-    'standard',
-  ];
-  public appearance: MatFormFieldAppearance = this.appearanceOptions[1];
+  public appearanceOptions: MatFormFieldAppearance[] = ['fill', 'outline'];
+  public appearance: MatFormFieldAppearance = this.appearanceOptions[0];
   searchInputTerm = '';
   debounce = 0;
 

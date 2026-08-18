@@ -1,8 +1,8 @@
 import { NgModule } from '@angular/core';
 import { CovalentUserProfileModule } from '@covalent/core/user-profile';
-import { MatLegacyButtonModule as MatButtonModule } from '@angular/material/legacy-button';
+import { MatButtonModule } from '@angular/material/button';
 import { MatDividerModule } from '@angular/material/divider';
-import { MatLegacyListModule as MatListModule } from '@angular/material/legacy-list';
+import { MatListModule } from '@angular/material/list';
 import { MatIconModule } from '@angular/material/icon';
 
 import { UserProfileDemoListItemsComponent } from './user-profile-demo-list-items.component';

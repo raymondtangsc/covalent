@@ -2,7 +2,7 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 import { MatIconModule } from '@angular/material/icon';
-import { MatLegacyListModule as MatListModule } from '@angular/material/legacy-list';
+import { MatListModule } from '@angular/material/list';
 
 import { UserProfileDemoComponent } from './user-profile-demo.component';
 import { UserProfileDemoBasicComponent } from './user-profile-demo-basic/user-profile-demo-basic.component';

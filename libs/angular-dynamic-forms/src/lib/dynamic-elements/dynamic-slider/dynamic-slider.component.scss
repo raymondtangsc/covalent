@@ -4,6 +4,18 @@
   }
 }
 
+// Material 17 deleted the legacy form field, so the label that used to borrow
+// `.mat-form-field-label` is styled here instead of reaching into Material.
+.td-dynamic-slider-label {
+  display: block;
+  font-size: 75%;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.td-dynamic-slider-focused .td-dynamic-slider-label {
+  color: var(--mdc-slider-handle-color, currentColor);
+}
+
 .td-dynamic-slider-field {
   position: relative;
   // [layout="row"]

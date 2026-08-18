@@ -1,8 +1,9 @@
 import { Renderer2 } from '@angular/core';
-import { MatLegacyDialogRef as MatDialogRef } from '@angular/material/legacy-dialog';
+import { MatDialogRef } from '@angular/material/dialog';
 import { DragRef } from '@angular/cdk/drag-drop';
 import { merge, Subscription, fromEvent } from 'rxjs';
 import { Point } from '@angular/cdk/drag-drop';
+import { getDialogElement } from '../dialog-element';
 
 enum corners {
   topRight = 'topRight',
@@ -65,9 +66,7 @@ export class ResizableDraggableDialog {
   }
 
   private _getDialogWrapper(): HTMLElement | null {
-    return (
-      <HTMLElement>this._document.getElementById(this._dialogRef.id) || {}
-    ).parentElement;
+    return getDialogElement(this._dialogRef).parentElement;
   }
 
   private _getViewportDimensions(): ClientRect | undefined {
