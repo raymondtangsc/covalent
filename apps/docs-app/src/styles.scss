@@ -265,12 +265,12 @@ $background: map-get($theme, background);
 // Active icon color in list nav
 mat-nav-list {
   [mat-list-item].active {
-    mat-icon[matListAvatar] {
+    mat-icon[matListItemAvatar] {
       background-color: mat-color($accent);
       color: mat-color($accent, default-contrast);
     }
 
-    mat-icon[matListIcon] {
+    mat-icon[matListItemIcon] {
       color: mat-color($accent);
     }
   }

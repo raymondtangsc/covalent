@@ -122,11 +122,11 @@
             <mat-nav-list hide-gt-sm>
               <ng-template let-item let-last="last" ngFor [ngForOf]="sections">
                 <a mat-list-item [routerLink]="[item.route]">
-                  <mat-icon matListAvatar>
+                  <mat-icon matListItemAvatar>
                     <span class="tc-{{ item.color }}">{{ item.icon }}</span>
                   </mat-icon>
-                  <h3 matLine>{{ item.title }}</h3>
-                  <p matLine>{{ item.description }}</p>
+                  <h3 matListItemTitle>{{ item.title }}</h3>
+                  <p matListItemLine>{{ item.description }}</p>
                 </a>
                 <mat-divider *ngIf="!last" [inset]="true"></mat-divider>
               </ng-template>

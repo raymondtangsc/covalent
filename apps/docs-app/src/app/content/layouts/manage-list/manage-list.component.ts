@@ -157,7 +157,7 @@ export class ManageListComponent {
           </mat-toolbar>
           <mat-nav-list td-sidenav-content [tdLayoutManageListClose]="!media.query('gt-sm')">
             <ng-template let-item let-last="last" ngFor [ngForOf]="navmenu">
-              <a mat-list-item> <mat-icon matListIcon>{ {item.icon} }</mat-icon> { {item.title} } </a>
+              <a mat-list-item> <mat-icon matListItemIcon>{ {item.icon} }</mat-icon> { {item.title} } </a>
             </ng-template>
           </mat-nav-list>
           <mat-toolbar>

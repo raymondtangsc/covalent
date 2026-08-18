@@ -6,17 +6,17 @@
   $background: map-get($theme, background);
 
   mat-list-item,
-  .mat-list-item-content {
+  .mdc-list-item__content {
     mat-icon {
       color: mat-color($foreground, icon);
 
-      &[matListAvatar] {
+      &[matListItemAvatar] {
         background-color: mat-color($background, hover);
       }
     }
   }
 
-  .mat-list-text {
+  .mdc-list-item__content {
     p {
       color: mat-color($foreground, disabled);
     }

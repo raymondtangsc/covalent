@@ -1,8 +1,8 @@
 @mixin td-icon-utilities() {
   mat-list-item,
-  .mat-list-item-content {
+  .mdc-list-item__content {
     mat-icon {
-      &[matListAvatar] {
+      &[matListItemAvatar] {
         align-items: center;
         align-content: center;
         justify-content: center;

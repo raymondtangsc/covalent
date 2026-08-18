@@ -4,7 +4,7 @@
   mat-sidenav {
     width: $navigation-drawer-width;
 
-    .mat-list-item-content {
+    .mdc-list-item__content {
       mat-icon {
         @include rtl(margin-left, 0, $margin);
         @include rtl(margin-right, $margin, 0);
