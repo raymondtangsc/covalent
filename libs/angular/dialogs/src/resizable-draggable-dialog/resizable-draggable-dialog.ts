@@ -120,14 +120,25 @@ export class ResizableDraggableDialog {
     this._dragRef.setFreeDragPosition({ x, y });
   }
 
+  private _handleZIndex(): number {
+    // The overlay pane is a flex container, so the dialog container takes part in
+    // z-index stacking even though it is statically positioned: Material 17 gives
+    // it `z-index: 7`. Handles left below that keep their resize cursors but never
+    // receive `pointerdown`.
+    const containerZIndex = parseInt(
+      getComputedStyle(getDialogElement(this._dialogRef)).zIndex,
+      10
+    );
+    return Number.isNaN(containerZIndex) ? 1 : containerZIndex + 1;
+  }
+
   private _attachCorners(): void {
+    const zIndex = `${this._handleZIndex()}`;
     Object.values(corners).forEach((corner: corners) => {
       const element: HTMLElement = this._renderer2.createElement('div');
       this.cornerElements = [...this.cornerElements, element];
       this._renderer2.setStyle(element, 'position', 'absolute');
-      // The MDC dialog surface paints over statically stacked siblings, which
-      // would swallow the pointerdown events these handles rely on.
-      this._renderer2.setStyle(element, 'z-index', '1');
+      this._renderer2.setStyle(element, 'z-index', zIndex);
       this._renderer2.setStyle(element, 'width', cornerWidth);
       this._renderer2.setStyle(element, 'height', cornerWidth);
       this._renderer2.appendChild(this._getDialogWrapper(), element);
