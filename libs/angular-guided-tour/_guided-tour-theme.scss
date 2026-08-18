@@ -9,15 +9,15 @@
   }
 
   .shepherd-title {
-    @include mat-typography-level-to-styles($config, subheading-2);
+    @include td-typography-level-to-styles($config, subheading-2);
   }
 
   .shepherd-text {
-    @include mat-typography-level-to-styles($config, body-1);
+    @include td-typography-level-to-styles($config, body-1);
   }
 
   .shepherd-progress {
-    @include mat-typography-level-to-styles($config, body-1);
+    @include td-typography-level-to-styles($config, body-1);
   }
 }
 
@@ -61,6 +61,9 @@
 
   // Bringing in mat-icon button styles
   // Class can't be passed so we must include mat button styles here
+  $mat-icon-button-size: 40px;
+  $mat-icon-button-border-radius: 50%;
+
   .shepherd-cancel-icon {
     min-width: 0;
     margin: 0;

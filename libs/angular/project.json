@@ -10,8 +10,7 @@
       "outputs": ["{workspaceRoot}/dist/libs/angular"],
       "options": {
         "project": "libs/angular/ng-package.json",
-        "tailwindConfig": "libs/angular/tailwind.config.js",
-        "updateBuildableProjectDepsInPackageJson": true
+        "tailwindConfig": "libs/angular/tailwind.config.js"
       },
       "configurations": {
         "production": {
@@ -27,8 +26,7 @@
       "executor": "@nx/jest:jest",
       "outputs": ["{workspaceRoot}/coverage/libs/angular"],
       "options": {
-        "jestConfig": "libs/angular/jest.config.js",
-        "passWithNoTests": true
+        "jestConfig": "libs/angular/jest.config.js"
       }
     },
     "build-scss": {
@@ -44,7 +42,7 @@
       }
     },
     "lint": {
-      "executor": "@nx/linter:eslint",
+      "executor": "@nx/eslint:lint",
       "options": {
         "lintFilePatterns": [
           "libs/angular/src/**/*.ts",

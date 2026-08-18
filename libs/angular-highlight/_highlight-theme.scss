@@ -1,5 +1,3 @@
-@import '@angular/material/theming';
-
 /**
 * Mimicking VS Dark+ theme as closely as possible
 */
@@ -8,11 +6,11 @@
     background: #1e1e21;
 
     .highlight {
-      color: $light-primary-text;
+      color: white;
     }
 
     .copy-button {
-      color: $light-primary-text;
+      color: white;
     }
 
     .hljs-comment,

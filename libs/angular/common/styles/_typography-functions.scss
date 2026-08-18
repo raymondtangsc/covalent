@@ -1,6 +1,27 @@
+// Names of the Angular Material 2014 typography levels mapped to their 2018 equivalents, so a
+// config produced by `mat.define-typography-config` can be read with either naming scheme.
+$_td-typography-level-aliases: (
+  display-4: headline-1,
+  display-3: headline-2,
+  display-2: headline-3,
+  display-1: headline-4,
+  headline: headline-5,
+  title: headline-6,
+  subheading-2: subtitle-1,
+  subheading-1: subtitle-2,
+);
+
+@function _td-resolve-level($config, $level) {
+  @if map-get($config, $level) != null {
+    @return $level;
+  }
+
+  @return map-get($_td-typography-level-aliases, $level);
+}
+
 // Utility for fetching a nested value from a typography config.
 @function _td-get-type-value($config, $level, $name) {
-  @return map-get(map-get($config, $level), $name);
+  @return map-get(map-get($config, _td-resolve-level($config, $level)), $name);
 }
 
 // Gets the font size for a level inside a typography config.
@@ -40,4 +61,12 @@
     line-height: $line-height,
     font-weight: $font-weight
   );
+}
+
+// Applies the font styles of a level inside a typography config.
+@mixin td-typography-level-to-styles($config, $level) {
+  font: td-font-weight($config, $level) #{td-font-size($config, $level)}/#{td-line-height(
+      $config,
+      $level
+    )} td-font-family($config);
 }

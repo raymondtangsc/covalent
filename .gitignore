@@ -41,3 +41,5 @@ Thumbs.db
 .angular
 storybook-static
 build-storybook.log
+
+.nx/cache

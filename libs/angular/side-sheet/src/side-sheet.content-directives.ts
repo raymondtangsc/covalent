@@ -120,13 +120,16 @@ export class CovalentSideSheetTitleDirective implements OnInit, OnDestroy {
 
     if (this._dialogRef) {
       Promise.resolve().then(() => {
-        this._dialogRef._containerInstance?._ariaLabelledByQueue?.push(this.id);
+        this._dialogRef.sideSheetContainerInstance?._ariaLabelledByQueue?.push(
+          this.id
+        );
       });
     }
   }
 
   ngOnDestroy(): void {
-    const queue = this._dialogRef?._containerInstance?._ariaLabelledByQueue;
+    const queue =
+      this._dialogRef?.sideSheetContainerInstance?._ariaLabelledByQueue;
 
     if (queue) {
       Promise.resolve().then(() => {

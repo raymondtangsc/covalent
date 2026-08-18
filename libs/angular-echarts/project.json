@@ -10,8 +10,7 @@
       "outputs": ["{workspaceRoot}/dist/libs/angular-echarts"],
       "options": {
         "project": "libs/angular-echarts/ng-package.json",
-        "tailwindConfig": "libs/angular-echarts/tailwind.config.js",
-        "updateBuildableProjectDepsInPackageJson": true
+        "tailwindConfig": "libs/angular-echarts/tailwind.config.js"
       },
       "configurations": {
         "production": {
@@ -28,7 +27,6 @@
       "outputs": ["{workspaceRoot}/coverage/libs/angular-echarts"],
       "options": {
         "jestConfig": "libs/angular-echarts/jest.config.js",
-        "passWithNoTests": true,
         "scripts": [
           "node_modules/echarts/dist/echarts.min.js",
           "node_modules/echarts-wordcloud/dist/echarts-wordcloud.min.js"
@@ -36,7 +34,7 @@
       }
     },
     "lint": {
-      "executor": "@nx/linter:eslint",
+      "executor": "@nx/eslint:lint",
       "options": {
         "lintFilePatterns": [
           "libs/angular-echarts/src/**/*.ts",

@@ -10,8 +10,7 @@
       "outputs": ["{workspaceRoot}/dist/libs/angular-code-editor"],
       "options": {
         "project": "libs/angular-code-editor/ng-package.json",
-        "tailwindConfig": "libs/angular-code-editor/tailwind.config.js",
-        "updateBuildableProjectDepsInPackageJson": true
+        "tailwindConfig": "libs/angular-code-editor/tailwind.config.js"
       },
       "configurations": {
         "production": {
@@ -38,13 +37,7 @@
       }
     },
     "lint": {
-      "executor": "@nx/linter:eslint",
-      "options": {
-        "lintFilePatterns": [
-          "libs/angular-code-editor/src/**/*.ts",
-          "libs/angular-code-editor/src/**/*.html"
-        ]
-      }
+      "executor": "@nx/eslint:lint"
     },
     "scsslint": {
       "executor": "nx:run-commands",

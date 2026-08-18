@@ -9,8 +9,7 @@
       "executor": "@nx/angular:package",
       "outputs": ["{workspaceRoot}/dist/libs/angular-text-editor"],
       "options": {
-        "project": "libs/angular-text-editor/ng-package.json",
-        "updateBuildableProjectDepsInPackageJson": true
+        "project": "libs/angular-text-editor/ng-package.json"
       },
       "configurations": {
         "production": {
@@ -26,18 +25,11 @@
       "executor": "@nx/jest:jest",
       "outputs": ["{workspaceRoot}/coverage/libs/angular-text-editor"],
       "options": {
-        "jestConfig": "libs/angular-text-editor/jest.config.js",
-        "passWithNoTests": true
+        "jestConfig": "libs/angular-text-editor/jest.config.js"
       }
     },
     "lint": {
-      "executor": "@nx/linter:eslint",
-      "options": {
-        "lintFilePatterns": [
-          "libs/angular-text-editor/src/**/*.ts",
-          "libs/angular-text-editor/src/**/*.html"
-        ]
-      }
+      "executor": "@nx/eslint:lint"
     },
     "scsslint": {
       "executor": "nx:run-commands",

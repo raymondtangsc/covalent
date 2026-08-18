@@ -117,7 +117,7 @@ export class _CovalentSideSheetBase<C extends _CovalentSideSheetContainerBase>
     }
 
     // Revert the previous side sheet config & size
-    sideSheetRef._containerInstance._animationStateChanged
+    sideSheetRef.sideSheetContainerInstance._animationStateChanged
       .pipe(
         filter(
           (event) =>

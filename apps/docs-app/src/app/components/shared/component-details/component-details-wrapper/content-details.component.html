@@ -25,7 +25,12 @@
     </h3>
   </div>
 
-  <nav mat-tab-nav-bar color="accent" class="push-bottom-lg">
+  <nav
+    mat-tab-nav-bar
+    color="accent"
+    class="push-bottom-lg"
+    [tabPanel]="tabPanel"
+  >
     <a
       mat-tab-link
       *ngFor="let link of navLinks"
@@ -38,5 +43,7 @@
     </a>
   </nav>
 
-  <router-outlet></router-outlet>
+  <mat-tab-nav-panel #tabPanel>
+    <router-outlet></router-outlet>
+  </mat-tab-nav-panel>
 </div>

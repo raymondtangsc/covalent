@@ -9,8 +9,7 @@
       "executor": "@nx/angular:package",
       "outputs": ["{workspaceRoot}/dist/libs/markdown-flavored"],
       "options": {
-        "project": "libs/markdown-flavored/ng-package.json",
-        "updateBuildableProjectDepsInPackageJson": true
+        "project": "libs/markdown-flavored/ng-package.json"
       },
       "configurations": {
         "production": {
@@ -26,18 +25,11 @@
       "executor": "@nx/jest:jest",
       "outputs": ["{workspaceRoot}/coverage/libs/markdown-flavored"],
       "options": {
-        "jestConfig": "libs/markdown-flavored/jest.config.js",
-        "passWithNoTests": true
+        "jestConfig": "libs/markdown-flavored/jest.config.js"
       }
     },
     "lint": {
-      "executor": "@nx/linter:eslint",
-      "options": {
-        "lintFilePatterns": [
-          "libs/markdown-flavored/src/**/*.ts",
-          "libs/markdown-flavored/src/**/*.html"
-        ]
-      }
+      "executor": "@nx/eslint:lint"
     },
     "scsslint": {
       "executor": "nx:run-commands",

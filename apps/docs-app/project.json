@@ -101,17 +101,11 @@
     "extract-i18n": {
       "executor": "@angular-devkit/build-angular:extract-i18n",
       "options": {
-        "browserTarget": "docs-app:build"
+        "buildTarget": "docs-app:build"
       }
     },
     "lint": {
-      "executor": "@nx/linter:eslint",
-      "options": {
-        "lintFilePatterns": [
-          "apps/docs-app/src/**/*.ts",
-          "apps/docs-app/src/**/*.html"
-        ]
-      }
+      "executor": "@nx/eslint:lint"
     },
     "scsslint": {
       "executor": "nx:run-commands",
@@ -127,8 +121,7 @@
       "executor": "@nx/jest:jest",
       "outputs": ["{workspaceRoot}/coverage/apps/docs-app"],
       "options": {
-        "jestConfig": "apps/docs-app/jest.config.js",
-        "passWithNoTests": true
+        "jestConfig": "apps/docs-app/jest.config.js"
       }
     }
   },

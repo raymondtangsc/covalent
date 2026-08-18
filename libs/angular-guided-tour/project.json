@@ -10,8 +10,7 @@
       "outputs": ["{workspaceRoot}/dist/libs/angular-guided-tour"],
       "options": {
         "project": "libs/angular-guided-tour/ng-package.json",
-        "tailwindConfig": "libs/angular-guided-tour/tailwind.config.js",
-        "updateBuildableProjectDepsInPackageJson": true
+        "tailwindConfig": "libs/angular-guided-tour/tailwind.config.js"
       },
       "configurations": {
         "production": {
@@ -27,18 +26,11 @@
       "executor": "@nx/jest:jest",
       "outputs": ["{workspaceRoot}/coverage/libs/angular-guided-tour"],
       "options": {
-        "jestConfig": "libs/angular-guided-tour/jest.config.js",
-        "passWithNoTests": true
+        "jestConfig": "libs/angular-guided-tour/jest.config.js"
       }
     },
     "lint": {
-      "executor": "@nx/linter:eslint",
-      "options": {
-        "lintFilePatterns": [
-          "libs/angular-guided-tour/src/**/*.ts",
-          "libs/angular-guided-tour/src/**/*.html"
-        ]
-      }
+      "executor": "@nx/eslint:lint"
     },
     "scsslint": {
       "executor": "nx:run-commands",

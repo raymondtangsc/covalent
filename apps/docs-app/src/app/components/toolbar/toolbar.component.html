@@ -44,7 +44,7 @@
       [matTooltip]="'Click here to change versions'"
     >
       {{ version }}
-      <mat-icon>arrow_drop_down</mat-icon>
+      <mat-icon iconPositionEnd>arrow_drop_down</mat-icon>
     </button>
     <mat-menu #verMenu="matMenu">
       <ng-template let-version ngFor [ngForOf]="versions">
