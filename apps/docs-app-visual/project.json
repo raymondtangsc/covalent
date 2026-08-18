@@ -1,5 +1,6 @@
 {
-  "root": "apps/docs-app-visual",
+  "name": "docs-app-visual",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
   "sourceRoot": "apps/docs-app-visual/src",
   "projectType": "application",
   "targets": {

@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 
 import { DynamicMenuDemoBasicComponent } from './dynamic-menu-demo-basic.component';
 import { CovalentDynamicMenuModule } from '@covalent/core/dynamic-menu';
-import { MatButtonModule } from '@angular/material/button';
+import { MatLegacyButtonModule as MatButtonModule } from '@angular/material/legacy-button';
 import { MatIconModule } from '@angular/material/icon';
 
 @NgModule({

@@ -1,7 +1,7 @@
 import { NgModule } from '@angular/core';
 import { PortalModule } from '@angular/cdk/portal';
 import { MatCommonModule } from '@angular/material/core';
-import { MatDialogModule } from '@angular/material/dialog';
+import { MatLegacyDialogModule as MatDialogModule } from '@angular/material/legacy-dialog';
 
 import { CovalentSideSheet } from './side-sheet';
 import { CovalentSideSheetContainerComponent } from './side-sheet-container';

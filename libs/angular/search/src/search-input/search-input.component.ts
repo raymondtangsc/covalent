@@ -22,8 +22,8 @@ import {
 } from '@angular/animations';
 import { NG_VALUE_ACCESSOR } from '@angular/forms';
 import { Dir } from '@angular/cdk/bidi';
-import { MatInput } from '@angular/material/input';
-import { MatFormFieldAppearance } from '@angular/material/form-field';
+import { MatLegacyInput as MatInput } from '@angular/material/legacy-input';
+import { MatLegacyFormFieldAppearance as MatFormFieldAppearance } from '@angular/material/legacy-form-field';
 import { fromEvent, Subject } from 'rxjs';
 import { debounceTime, skip, takeUntil } from 'rxjs/operators';
 import {

@@ -6,8 +6,8 @@ import { CodeEditorDemoRoutingModule } from './code-editor-demo-routing.module';
 import { CodeEditorDemoMonacoComponent } from './code-editor-demo-monaco/code-editor-demo-monaco.component';
 import { DemoModule } from '../../../../../components/shared/demo-tools/demo.module';
 import { FormsModule } from '@angular/forms';
-import { MatFormFieldModule } from '@angular/material/form-field';
-import { MatSelectModule } from '@angular/material/select';
+import { MatLegacyFormFieldModule as MatFormFieldModule } from '@angular/material/legacy-form-field';
+import { MatLegacySelectModule as MatSelectModule } from '@angular/material/legacy-select';
 import { CodeEditorDemoBasicSharedModule } from './code-editor-demo-basic/code-editor-demo-basic-shared';
 
 @NgModule({

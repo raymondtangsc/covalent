@@ -5,7 +5,7 @@ import {
   Output,
   ViewChild,
 } from '@angular/core';
-import { MatMenu } from '@angular/material/menu';
+import { MatLegacyMenu as MatMenu } from '@angular/material/legacy-menu';
 import { IMenuItem, ITdDynamicMenuLinkClickEvent } from '../dynamic-menu.menu';
 
 @Component({

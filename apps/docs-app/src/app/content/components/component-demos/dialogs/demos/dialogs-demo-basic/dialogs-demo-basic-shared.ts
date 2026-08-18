@@ -1,7 +1,7 @@
 import { NgModule } from '@angular/core';
 import { CovalentDialogsModule } from '@covalent/core/dialogs';
 import { DialogsDemoBasicComponent } from './dialogs-demo-basic.component';
-import { MatButtonModule } from '@angular/material/button';
+import { MatLegacyButtonModule as MatButtonModule } from '@angular/material/legacy-button';
 
 @NgModule({
   declarations: [DialogsDemoBasicComponent],

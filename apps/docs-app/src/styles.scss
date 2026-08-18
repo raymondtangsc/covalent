@@ -22,7 +22,16 @@ $custom-toolbar-typography: mat-typography-config(
 
 // Include the base styles for Angular Material core. We include this here so that you only
 // have to load a single css file for Angular Material in your app.
-@include mat.core($custom-typography);
+// TODO(v15): As of v15 mat.legacy-core no longer includes default typography styles.
+//  The following line adds:
+//    1. Default typography styles for all components
+//    2. Styles for typography hierarchy classes (e.g. .mat-headline-1)
+//  If you specify typography styles for the components you use elsewhere, you should delete this line.
+//  If you don't need the default component typographies but still want the hierarchy styles,
+//  you can delete this line and instead use:
+//    `@include mat.legacy-typography-hierarchy($custom-typography);`
+@include mat.all-legacy-component-typographies($custom-typography);
+@include mat.legacy-core();
 
 // Setting the toolbar to the proper spec weight
 @include mat-toolbar-typography($custom-toolbar-typography);
@@ -62,7 +71,7 @@ $theme: mat-light-theme($primary, $accent, $warn);
 // Include theme styles for core and each component used in your app.
 // Alternatively, you can import and @include the theme mixins for each component
 // that you are using.
-@include angular-material-theme($theme);
+@include mat.all-legacy-component-themes($theme);
 @include covalent-theme($theme);
 @include covalent-markdown-theme($theme);
 @include covalent-highlight-theme(
@@ -81,7 +90,7 @@ $theme: mat-light-theme($primary, $accent, $warn);
   $accent-alt: mat-palette($td-slate, 700, 100, 900);
   $warn-alt: mat-palette($mat-red, 600, 200, 900);
   $theme-alt: mat-light-theme($primary-alt, $accent-alt, $warn-alt);
-  @include angular-material-theme($theme-alt);
+  @include mat.all-legacy-component-themes($theme-alt);
   @include covalent-theme($theme-alt);
 
   .tc-primary {
@@ -115,7 +124,7 @@ body .mat-card {
   $accent-dark: mat-palette($td-orange, 800, 200, 900);
   $warn-dark: mat-palette($mat-red, 600, 200, 900);
   $theme-dark: mat-dark-theme($primary-dark, $accent-dark, $warn-dark);
-  @include angular-material-theme($theme-dark);
+  @include mat.all-legacy-component-themes($theme-dark);
   @include covalent-theme($theme-dark);
   @include covalent-markdown-theme($theme-dark);
   @include covalent-flavored-markdown-theme($theme-dark);
@@ -152,7 +161,7 @@ body .mat-card {
   $accent-docs: mat-palette($mat-cyan, A400);
   $warn-docs: mat-palette($mat-red, 600);
   $theme-docs: mat-light-theme($primary-docs, $accent-docs, $warn-docs);
-  @include angular-material-theme($theme-docs);
+  @include mat.all-legacy-component-themes($theme-docs);
   @include covalent-theme($theme-docs);
 
   .tc-primary {
@@ -181,7 +190,7 @@ body .mat-card {
 
   $blue-orange: mat-light-theme($primary2, $accent2, $warn2);
 
-  @include angular-material-theme($blue-orange);
+  @include mat.all-legacy-component-themes($blue-orange);
   @include covalent-theme($blue-orange);
 }
 
@@ -192,7 +201,7 @@ body .mat-card {
 
   $blue-grey-deep-orange: mat-light-theme($primary3, $accent3, $warn3);
 
-  @include angular-material-theme($blue-grey-deep-orange);
+  @include mat.all-legacy-component-themes($blue-grey-deep-orange);
   @include covalent-theme($blue-grey-deep-orange);
 }
 

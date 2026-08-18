@@ -12,7 +12,7 @@ import {
   AfterViewChecked,
 } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
-import { MatTooltip } from '@angular/material/tooltip';
+import { MatLegacyTooltip as MatTooltip } from '@angular/material/legacy-tooltip';
 import { ICopyCodeTooltips } from './copy-code-button/copy-code-button.component';
 
 import hljs from 'highlight.js';

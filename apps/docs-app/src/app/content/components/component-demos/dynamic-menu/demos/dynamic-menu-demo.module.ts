@@ -5,9 +5,9 @@ import { DynamicMenuDemoComponent } from './dynamic-menu-demo.component';
 import { DynamicMenuDemoRoutingModule } from './dynamic-menu-demo-routing.module';
 import { DemoModule } from '../../../../../components/shared/demo-tools/demo.module';
 import { MatIconModule } from '@angular/material/icon';
-import { MatButtonModule } from '@angular/material/button';
-import { MatListModule } from '@angular/material/list';
-import { MatTabsModule } from '@angular/material/tabs';
+import { MatLegacyButtonModule as MatButtonModule } from '@angular/material/legacy-button';
+import { MatLegacyListModule as MatListModule } from '@angular/material/legacy-list';
+import { MatLegacyTabsModule as MatTabsModule } from '@angular/material/legacy-tabs';
 import { MatToolbarModule } from '@angular/material/toolbar';
 
 import { DynamicMenuHeroSharedModule } from './dynamic-menu-demo-basic/dynamic-menu-hero.shared';

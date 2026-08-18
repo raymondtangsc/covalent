@@ -1,5 +1,5 @@
 import { Renderer2 } from '@angular/core';
-import { MatDialogRef } from '@angular/material/dialog';
+import { MatLegacyDialogRef as MatDialogRef } from '@angular/material/legacy-dialog';
 import { DragRef } from '@angular/cdk/drag-drop';
 import { merge, Subscription, fromEvent } from 'rxjs';
 import { Point } from '@angular/cdk/drag-drop';

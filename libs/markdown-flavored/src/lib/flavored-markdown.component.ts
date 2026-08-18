@@ -23,9 +23,9 @@ import {
   OnDestroy,
 } from '@angular/core';
 
-import { MatCheckbox } from '@angular/material/checkbox';
+import { MatLegacyCheckbox as MatCheckbox } from '@angular/material/legacy-checkbox';
 import { MatSort } from '@angular/material/sort';
-import { MatTableDataSource } from '@angular/material/table';
+import { MatLegacyTableDataSource as MatTableDataSource } from '@angular/material/legacy-table';
 import { Subject } from 'rxjs';
 import { takeUntil } from 'rxjs/operators';
 
@@ -98,7 +98,8 @@ export class TdFlavoredMarkdownButtonComponent {
   @Input() text = '';
   @Input() data = '';
   @Output()
-  clicked: EventEmitter<ITdFlavoredMarkdownButtonClickEvent> = new EventEmitter<ITdFlavoredMarkdownButtonClickEvent>();
+  clicked: EventEmitter<ITdFlavoredMarkdownButtonClickEvent> =
+    new EventEmitter<ITdFlavoredMarkdownButtonClickEvent>();
   emitClick(): void {
     this.clicked.emit({ text: this.text, data: this.data });
   }
@@ -223,7 +224,8 @@ export class TdFlavoredMarkdownComponent
    * Is an object containing text and data of button
    */
   @Output()
-  buttonClicked: EventEmitter<ITdFlavoredMarkdownButtonClickEvent> = new EventEmitter<ITdFlavoredMarkdownButtonClickEvent>();
+  buttonClicked: EventEmitter<ITdFlavoredMarkdownButtonClickEvent> =
+    new EventEmitter<ITdFlavoredMarkdownButtonClickEvent>();
 
   @ViewChild(TdFlavoredMarkdownContainerDirective, { static: true })
   container!: TdFlavoredMarkdownContainerDirective;

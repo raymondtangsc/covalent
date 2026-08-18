@@ -3,9 +3,9 @@ import {
   TdMarkdownNavigatorWindowService,
   TdMarkdownNavigatorWindowComponent,
 } from '@covalent/markdown-navigator';
-import { MatDialogRef } from '@angular/material/dialog';
+import { MatLegacyDialogRef as MatDialogRef } from '@angular/material/legacy-dialog';
 import { ITdFlavoredMarkdownButtonClickEvent } from '@covalent/flavored-markdown';
-import { MatSnackBar } from '@angular/material/snack-bar';
+import { MatLegacySnackBar as MatSnackBar } from '@angular/material/legacy-snack-bar';
 import { Subject, takeUntil } from 'rxjs';
 
 @Component({

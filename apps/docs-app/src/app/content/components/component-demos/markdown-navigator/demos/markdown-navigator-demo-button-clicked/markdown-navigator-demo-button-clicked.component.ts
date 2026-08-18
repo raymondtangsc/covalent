@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { ITdFlavoredMarkdownButtonClickEvent } from '@covalent/flavored-markdown';
-import { MatSnackBar } from '@angular/material/snack-bar';
+import { MatLegacySnackBar as MatSnackBar } from '@angular/material/legacy-snack-bar';
 import { IMarkdownNavigatorItem } from '@covalent/markdown-navigator';
 
 @Component({

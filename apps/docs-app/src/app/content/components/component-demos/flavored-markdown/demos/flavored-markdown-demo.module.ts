@@ -9,7 +9,7 @@ import { FlavoredMarkdownDemoComponent } from './flavored-markdown-demo.componen
 import { FlavoredMarkdownDemoRoutingModule } from './flavored-markdown-demo-routing.module';
 import { DemoModule } from '../../../../../components/shared/demo-tools/demo.module';
 import { FlavoredMarkdownDemoButtonsComponent } from './flavored-markdown-demo-buttons/flavored-markdown-demo-buttons.component';
-import { MatSnackBarModule } from '@angular/material/snack-bar';
+import { MatLegacySnackBarModule as MatSnackBarModule } from '@angular/material/legacy-snack-bar';
 
 @NgModule({
   declarations: [

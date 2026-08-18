@@ -2,10 +2,10 @@ import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule, Routes } from '@angular/router';
 
-import { MatCardModule } from '@angular/material/card';
-import { MatRadioModule } from '@angular/material/radio';
+import { MatLegacyCardModule as MatCardModule } from '@angular/material/legacy-card';
+import { MatLegacyRadioModule as MatRadioModule } from '@angular/material/legacy-radio';
 import { MatDividerModule } from '@angular/material/divider';
-import { MatTabsModule } from '@angular/material/tabs';
+import { MatLegacyTabsModule as MatTabsModule } from '@angular/material/legacy-tabs';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 import { setComponentRoutes } from '../../../../content/components/components';
@@ -13,7 +13,7 @@ import { ComponentDetailsModule } from '../../../../components/shared/component-
 import { CovalentHighlightModule } from '@covalent/highlight';
 import { CovalentCodeEditorModule } from '@covalent/code-editor';
 import { DocumentationToolsModule } from '../../../../documentation-tools';
-import { MatButtonModule } from '@angular/material/button';
+import { MatLegacyButtonModule as MatButtonModule } from '@angular/material/legacy-button';
 import { MarkdownNavigatorBasicSharedModule } from './demos/markdown-navigator-demo-basic/markdown-navigator-demo-basic-shared';
 import { MarkdownNavigatorDemoBasicComponent } from './demos/markdown-navigator-demo-basic/markdown-navigator-demo-basic.component';
 
