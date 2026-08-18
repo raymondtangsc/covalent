@@ -125,6 +125,9 @@ export class ResizableDraggableDialog {
       const element: HTMLElement = this._renderer2.createElement('div');
       this.cornerElements = [...this.cornerElements, element];
       this._renderer2.setStyle(element, 'position', 'absolute');
+      // The MDC dialog surface paints over statically stacked siblings, which
+      // would swallow the pointerdown events these handles rely on.
+      this._renderer2.setStyle(element, 'z-index', '1');
       this._renderer2.setStyle(element, 'width', cornerWidth);
       this._renderer2.setStyle(element, 'height', cornerWidth);
       this._renderer2.appendChild(this._getDialogWrapper(), element);
