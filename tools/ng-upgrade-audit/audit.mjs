@@ -152,6 +152,72 @@ function classifyCompilation(pkgDir) {
   return 'no-angular-output';
 }
 
+const SOURCE_DIRS = ['apps', 'libs', 'tools'];
+const SOURCE_FILE_RE = /\.(m?[jt]sx?|html|s?css)$/;
+const SPECIFIER_RE =
+  /(?:from\s*|import\s*|require\(\s*|@use\s*|@import\s*)['"]([^'"]+)['"]/g;
+const STYLE_SPECIFIER_RE = /\.(s?css|sass)$/;
+
+/**
+ * Every bare module specifier imported by workspace source, split by whether the import
+ * pulls in code or only a stylesheet. A multi-framework package can ship a View Engine
+ * Angular entry point while the workspace only ever consumes its CSS, in which case the
+ * Angular build never sees it.
+ */
+function collectWorkspaceSpecifiers() {
+  const code = new Set();
+  const style = new Set();
+
+  const walk = (dir) => {
+    let entries;
+    try {
+      entries = readdirSync(dir, { withFileTypes: true });
+    } catch {
+      return;
+    }
+    for (const entry of entries) {
+      const path = join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (entry.name === 'node_modules' || entry.name.startsWith('.'))
+          continue;
+        walk(path);
+        continue;
+      }
+      if (!SOURCE_FILE_RE.test(entry.name)) continue;
+      const source = readFileSync(path, 'utf8');
+      for (const match of source.matchAll(SPECIFIER_RE)) {
+        const specifier = match[1];
+        if (specifier.startsWith('.') || specifier.startsWith('/')) continue;
+        const bare = specifier.replace(/^~/, '');
+        (STYLE_SPECIFIER_RE.test(bare) ? style : code).add(bare);
+      }
+    }
+  };
+
+  for (const dir of SOURCE_DIRS) walk(join(ROOT, dir));
+  return { code, style };
+}
+
+const workspaceSpecifiers = collectWorkspaceSpecifiers();
+
+const importsPackage = (set, name) => {
+  for (const specifier of set) {
+    if (specifier === name || specifier.startsWith(`${name}/`)) return true;
+  }
+  return false;
+};
+
+/**
+ * How the workspace consumes the package: 'code' (imported by TS/JS, so the Angular
+ * compiler sees it), 'style-only' (only a stylesheet subpath is imported) or 'unused'
+ * (declared in package.json but imported nowhere in workspace source).
+ */
+function classifyUsage(name) {
+  if (importsPackage(workspaceSpecifiers.code, name)) return 'code';
+  if (importsPackage(workspaceSpecifiers.style, name)) return 'style-only';
+  return 'unused';
+}
+
 /** True when the installed artifact contains Angular runtime code, whatever it declares. */
 const ANGULAR_ARTIFACT = new Set([
   'partial-ivy',
@@ -222,6 +288,7 @@ async function auditPackage(name, declaredRange) {
     angularAware,
     angularPeerRange: installedAngularPeer,
     compilation,
+    usage: classifyUsage(name),
     latestVersion: null,
     compatibleVersion: null,
     compatibleVersionPeerRange: null,
@@ -322,7 +389,8 @@ async function auditPackage(name, declaredRange) {
     record.compilation === 'view-engine' ||
     record.compilation === 'view-engine-ngcc-processed'
   ) {
-    record.verdict = 'hard-blocker';
+    record.verdict =
+      record.usage === 'code' ? 'hard-blocker' : 'hard-blocker-dormant';
     // A View Engine package with no Angular peer range "admits" every version on paper;
     // the artifact format overrides that, so report no compatible version.
     record.compatibleVersion = null;
@@ -332,6 +400,14 @@ async function auditPackage(name, declaredRange) {
         ? 'Published as View Engine and only usable here because ngcc recompiled it in node_modules (`__processed_by_ivy_ngcc__`). Angular 16 removed ngcc, so this cannot be consumed by Angular >= 16 without recompiling from source.'
         : 'Installed build is View Engine. Angular 16 removed ngcc, so this cannot be consumed by Angular >= 16 without recompiling from source.'
     );
+    if (record.verdict === 'hard-blocker-dormant') {
+      record.notes.push(
+        record.usage === 'style-only'
+          ? 'Workspace source only imports a stylesheet subpath of this package, never its Angular entry point, so the Angular compiler never sees the View Engine build: not a blocker while that stays true. Pin it, and fail the build if an Angular import is ever added.'
+          : 'Declared in package.json but imported nowhere in workspace source, so the View Engine build is never compiled: remove the dependency rather than resolving it.'
+      );
+      return record;
+    }
     record.notes.push(
       `Latest published version is ${record.latestVersion}; escalate to the vendor, check whether the Angular wrapper can be dropped for the plain JS core, fork/recompile if source rights exist, isolate the feature, or replace the dependency.`
     );
@@ -391,6 +467,7 @@ async function mapLimit(items, limit, fn) {
 
 const VERDICT_ORDER = [
   'hard-blocker',
+  'hard-blocker-dormant',
   'soft-blocker',
   'needs-manual-review',
   'unknown',
@@ -404,6 +481,7 @@ const VERDICT_ORDER = [
 
 const VERDICT_LABEL = {
   'hard-blocker': 'HARD BLOCKER',
+  'hard-blocker-dormant': 'View Engine, not imported',
   'soft-blocker': 'soft blocker',
   'needs-manual-review': 'manual review',
   unknown: 'unknown',
@@ -434,6 +512,11 @@ function toMarkdown(records) {
     `| HARD BLOCKER | ${count(
       'hard-blocker'
     )} | View Engine build; impossible on Angular >= 16 without source access |`
+  );
+  lines.push(
+    `| View Engine, not imported | ${count(
+      'hard-blocker-dormant'
+    )} | View Engine build, but no workspace code imports it; blocked only if adopted |`
   );
   lines.push(
     `| soft blocker | ${count(

@@ -30,13 +30,14 @@ are both invisible to peer-range tooling:
 
 Verdicts and what each one means for planning:
 
-| Verdict                    | Remediation                                                                                                                                                                                                                     |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `HARD BLOCKER`             | View Engine build. Angular 16 removed ngcc, so there is no flag or shim: recompile from source, drop the Angular wrapper, isolate the feature, or replace the dependency. Needs a decision in week one, not at the 16 boundary. |
-| `soft blocker`             | Ivy build whose published peer range excludes the target. Relax with npm `overrides` / `patch-package`, or fork. Hours, not quarters.                                                                                           |
-| `check support matrix`     | Nx and similar tools version independently of Angular; read their own support matrix and migrate with `nx migrate`. Expect the `@nrwl/*` → `@nx/*` rename.                                                                      |
-| `upgrade` / `tooling bump` | A compatible version is published; bump it.                                                                                                                                                                                     |
-| `Angular first-party`      | Moved by `ng update` in lockstep with the framework.                                                                                                                                                                            |
+| Verdict                     | Remediation                                                                                                                                                                                                                     |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `HARD BLOCKER`              | View Engine build. Angular 16 removed ngcc, so there is no flag or shim: recompile from source, drop the Angular wrapper, isolate the feature, or replace the dependency. Needs a decision in week one, not at the 16 boundary. |
+| `View Engine, not imported` | View Engine build that no workspace code imports — only a stylesheet subpath, or nothing at all. Not on the compile path, so it does not gate the upgrade; pin it, and re-decide if the Angular entry point is ever adopted.    |
+| `soft blocker`              | Ivy build whose published peer range excludes the target. Relax with npm `overrides` / `patch-package`, or fork. Hours, not quarters.                                                                                           |
+| `check support matrix`      | Nx and similar tools version independently of Angular; read their own support matrix and migrate with `nx migrate`. Expect the `@nrwl/*` → `@nx/*` rename.                                                                      |
+| `upgrade` / `tooling bump`  | A compatible version is published; bump it.                                                                                                                                                                                     |
+| `Angular first-party`       | Moved by `ng update` in lockstep with the framework.                                                                                                                                                                            |
 
 ### The planted blocker
 
@@ -46,7 +47,14 @@ in for a vendor-supplied SSO SDK: consumed through a thin wrapper
 range, last release predates Angular 9, and no newer version to upgrade to. It builds
 fine on Angular 14 because ngcc recompiles it, and it is a wall at Angular 16 — which is
 the point: the audit finds it on day one instead of the migration discovering it three
-majors in.
+majors in. It duly failed the Angular 16 build (`NG6002`) and was resolved by deleting the
+Angular wrapper — see [`15-to-16.md`](./15-to-16.md), which keeps the failure on record even
+though the dependency is no longer in the tree.
+
+## Stage logs
+
+One document per major, with the breaking changes actually hit and the verification run:
+[`14-to-15.md`](./14-to-15.md), [`15-to-16.md`](./15-to-16.md).
 
 ## 2. Baseline coverage (`apps/docs-app-visual`)
 

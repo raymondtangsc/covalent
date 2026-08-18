@@ -6,11 +6,12 @@
   "prefix": "covalent",
   "targets": {
     "build": {
-      "executor": "@nrwl/angular:package",
+      "executor": "@nx/angular:package",
       "outputs": ["{workspaceRoot}/dist/libs/angular-echarts"],
       "options": {
         "project": "libs/angular-echarts/ng-package.json",
-        "tailwindConfig": "libs/angular-echarts/tailwind.config.js"
+        "tailwindConfig": "libs/angular-echarts/tailwind.config.js",
+        "updateBuildableProjectDepsInPackageJson": true
       },
       "configurations": {
         "production": {
@@ -23,7 +24,7 @@
       "defaultConfiguration": "production"
     },
     "test": {
-      "executor": "@nrwl/jest:jest",
+      "executor": "@nx/jest:jest",
       "outputs": ["{workspaceRoot}/coverage/libs/angular-echarts"],
       "options": {
         "jestConfig": "libs/angular-echarts/jest.config.js",
@@ -35,7 +36,7 @@
       }
     },
     "lint": {
-      "executor": "@nrwl/linter:eslint",
+      "executor": "@nx/linter:eslint",
       "options": {
         "lintFilePatterns": [
           "libs/angular-echarts/src/**/*.ts",
@@ -46,7 +47,7 @@
       }
     },
     "scsslint": {
-      "executor": "@nrwl/workspace:run-commands",
+      "executor": "nx:run-commands",
       "options": {
         "commands": [
           {

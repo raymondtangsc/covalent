@@ -5,14 +5,14 @@
   "projectType": "application",
   "targets": {
     "e2e": {
-      "executor": "@nrwl/workspace:run-commands",
+      "executor": "nx:run-commands",
       "options": {
         "command": "npx playwright test -c apps/docs-app-visual/playwright.config.ts",
         "cwd": "."
       }
     },
     "e2e-update-baselines": {
-      "executor": "@nrwl/workspace:run-commands",
+      "executor": "nx:run-commands",
       "options": {
         "command": "npx playwright test -c apps/docs-app-visual/playwright.config.ts --update-snapshots",
         "cwd": "."

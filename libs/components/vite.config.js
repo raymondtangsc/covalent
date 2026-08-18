@@ -17,6 +17,11 @@ module.exports = defineConfig({
     },
   },
   test: {
+    // `safevalues` (pulled in by @material/base) ships extensionless relative imports in its
+    // ESM build, which Node cannot resolve when the package is externalized.
+    deps: {
+      inline: ['safevalues'],
+    },
     coverage: {
       provider: 'c8',
       enabled: true,

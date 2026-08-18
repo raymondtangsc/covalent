@@ -3,6 +3,7 @@ import {
   Directive,
   Input,
   OnChanges,
+  OnDestroy,
   OnInit,
   Optional,
   SimpleChanges,
@@ -93,7 +94,7 @@ export class CovalentSideSheetCloseDirective implements OnInit, OnChanges {
   selector: '[td-side-sheet-title], [CovalentSideSheetTitle]',
   exportAs: 'CovalentSideSheetTitle',
 })
-export class CovalentSideSheetTitleDirective implements OnInit {
+export class CovalentSideSheetTitleDirective implements OnInit, OnDestroy {
   /** Unique id for the dialog title. If none is supplied, it will be auto-generated. */
   @Input() id = `td-side-sheet-title-${dialogElementUid++}`;
 
@@ -110,19 +111,31 @@ export class CovalentSideSheetTitleDirective implements OnInit {
   ) {}
 
   ngOnInit(): void {
-    if (this._dialogRef) {
-      Promise.resolve().then(() => {
-        const container = this._dialogRef._containerInstance;
-
-        if (container && !container._ariaLabelledBy) {
-          container._ariaLabelledBy = this.id;
-        }
-      });
-    } else {
+    if (!this._dialogRef) {
       this._dialogRef = getClosestDialog(
         this._elementRef,
         this._dialog.openSideSheets
       );
+    }
+
+    if (this._dialogRef) {
+      Promise.resolve().then(() => {
+        this._dialogRef._containerInstance?._ariaLabelledByQueue?.push(this.id);
+      });
+    }
+  }
+
+  ngOnDestroy(): void {
+    const queue = this._dialogRef?._containerInstance?._ariaLabelledByQueue;
+
+    if (queue) {
+      Promise.resolve().then(() => {
+        const index = queue.indexOf(this.id);
+
+        if (index > -1) {
+          queue.splice(index, 1);
+        }
+      });
     }
   }
 }
