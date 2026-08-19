@@ -100,17 +100,108 @@ with **no visible message text** (red label/underline only) — also upstream, n
 
 ## Side-sheet accessible name
 
-`libs/angular/side-sheet` has its own `CovalentSideSheetContainerComponent` which exposes only
-`_ariaLabelledBy` and binds `@HostBinding('attr.aria-labelledby')` **once at construction** from
+`libs/angular/side-sheet` has its own `CovalentSideSheetContainerComponent`. Historically it exposed only
+`_ariaLabelledBy` and bound `@HostBinding('attr.aria-labelledby')` **once at construction** from
 `_config.ariaLabelledBy`. `_containerInstance` is _declared_ as Material's `_MatDialogContainerBase` in
 `side-sheet-ref.ts`, so directive code that touches Material private APIs (`_ariaLabelledBy`,
-`_ariaLabelledByQueue`) type-checks but is a runtime no-op: `td-side-sheet-title` gets an id, yet the
-container's `aria-labelledby` stays `null`. Setting `ariaLabelledBy` in the open config is the path that
-actually works. No docs-app demo uses `td-side-sheet-title`, so to observe this you must temporarily add
+`_ariaLabelledByQueue`) type-checks but can be a runtime no-op: `td-side-sheet-title` gets an id, yet the
+container's `aria-labelledby` stays `null` (observed broken through Angular 16). Once the container has a real
+`_ariaLabelledByQueue` **and** a getter-based host binding, it resolves correctly (verified on Angular 17:
+`td-side-sheet-title-0` on the first open, `-1` on the second). Because a broken fix is pixel-identical to a
+working one, always **read the attribute value**, on the first _and_ second open — do not judge by screenshot.
+Setting `ariaLabelledBy` in the open config is the path that always works. No docs-app demo uses
+`td-side-sheet-title`, so to observe this you must temporarily add
 `<h2 td-side-sheet-title>...</h2>` to a demo template — use
 `apps/.../component-demos/side-sheet/sidesheet.component.html` (the **hero/Overview** demo, selector
 `sidesheet-demo`); the files under `.../side-sheet/demos/side-sheet-demo-basic/` only render on the
 **Examples** tab, so editing those and looking at Overview silently shows nothing. Revert the edit afterwards.
+
+## MDC migration traps (Angular 17+, Material MDC DOM)
+
+When legacy Material is gone and every component uses MDC DOM/classes, these are the high-yield manual checks;
+none of them are covered by the Playwright screenshot suite:
+
+- **Lists**: `matLine`/`matListAvatar`/`matListIcon` became
+  `matListItemTitle`/`matListItemLine`/`matListItemAvatar`/`matListItemIcon`. A miss yields collapsed rows or a
+  full-width avatar. Check `#/components/user-profile/examples` (the "With list items" menu),
+  `#/layouts/{nav-list,card-over,manage-list}`, the `hide-gt-sm` mobile nav list on `#/` at a narrow window, and
+  the Icon card on `#/components/loading/examples`. Correct markup shows `mdc-list-item--with-two-lines` and
+  `.mdc-list-item__start` on the host. Note MDC secondary lines use `white-space: nowrap`, so a long value (e.g.
+  the user-profile email) may legitimately ellipsize at narrower widths — measure `offsetWidth` vs `scrollWidth`
+  before calling it a regression.
+- **Dialog drag/resize is the most likely real breakage.** `libs/angular/dialogs/.../resizable-draggable-dialog.ts`
+  appends four absolutely-positioned 16px corner handles to the overlay pane as **siblings of**
+  `mat-dialog-container`. Symptom: toolbar dragging works, corner resizing does nothing (and selects text
+  instead). Root cause is stacking, not the resize math.
+  - The overlay pane computes to `display: flex`, and **flex items participate in z-index stacking even when
+    `position: static`**. Material's `.mdc-dialog` rule sets `z-index: 7` on the dialog container, so the
+    container paints above any handle with a _lower_ z-index. A handle `z-index` of `1` is therefore **not
+    enough** — it must exceed the container's effective value (7 at Material 17). Verify the number empirically
+    rather than assuming: `getComputedStyle(pane.querySelector('mat-dialog-container')).zIndex`.
+  - **This container z-index is Material-version-specific, so re-measure it at every upgrade stage.** At Material
+    17 the container computes to `7` and buries `z-index: 1` handles; from Material **18** onwards (measured at 18
+    and at 20) Angular Material emits no
+    `z-index` rule for the dialog container at all, so it computes to `auto` and the upstream `z-index: 1` handles
+    work fine (verified on Covalent `main` / Material 20.2.14 — all four corners resize on all three surfaces).
+    Consequence: a fix that _derives_ the handle z-index from the container (container + 1) is correct at every
+    version, whereas a hardcoded literal is only right for one. Note the reading is ambiguous on its own: handles at
+    `1` is both the original defect's signature _and_ the correct `NaN` fallback when the container is `auto`, so
+    always read the container value alongside the handles before concluding anything. To scan for the rule instead
+    of guessing:
+    ```js
+    [...document.styleSheets]
+      .flatMap((s) => {
+        try {
+          return [...s.cssRules];
+        } catch {
+          return [];
+        }
+      })
+      .filter(
+        (r) =>
+          r.selectorText &&
+          /mdc-dialog|mat-mdc-dialog-container/.test(r.selectorText) &&
+          r.style.getPropertyValue('z-index')
+      );
+    ```
+    A decisive A/B experiment that needs no code change: with a dialog open, set
+    `container.style.zIndex = '7'` to emulate Material 17 — the handles flip to BLOCKED and a corner drag selects
+    text — then clear it and watch them become REACHABLE again.
+  - Hit-test each corner, and beware a false negative: the bottom-right handle contains an
+    `<i class="material-icons">` child, so compare against descendants, not just the handle itself:
+    ```js
+    const top = document.elementsFromPoint(cx, cy)[0];
+    const reachable = top === handle || handle.contains(top);
+    ```
+    Temporarily setting the handles' `z-index` above the container in the console makes the identical gesture
+    resize correctly — a clean way to prove the rest of the implementation is fine.
+  - **Verifying a change to how the dialog element is _resolved_** (e.g. moving from
+    `dialogRef._containerInstance._elementRef.nativeElement` to `document.getElementById(dialogRef.id)`): with a
+    dialog open, assert the two are identity-equal —
+    `document.getElementById(dialogRef.id) === dialogRef._containerInstance._elementRef.nativeElement` — which
+    distinguishes "the public path works" from "it silently fell back". The derived handle z-index is a free tell
+    for _which_ element got resolved: `container + 1` (8 at Material 17) means the container; `1` means
+    `parseInt('auto')` → `NaN` fallback; `1001` means the overlay pane was resolved instead. Handles must be
+    parented to `.cdk-overlay-pane`, never `.cdk-overlay-container`.
+  - Assert the clamps too: `_handleMouseDown()` enforces a **200x200 minimum** and a viewport maximum, and pins
+    the opposite edge for topRight/bottomLeft/topLeft, so a big shrink drag should land exactly on `200x200` and
+    the rect should stay within `[0, innerWidth] x [0, innerHeight]`.
+  - **Raising the handles has a regression risk in the other direction:** `.td-window-dialog-close` sits at the
+    far right of the window-dialog toolbar and overlaps the `topRight` handle box by roughly 8x12px. The close
+    button's centre stays clickable, but check the button still closes the dialog after any z-index change.
+    Test all of: "Draggable resizable window dialog" and "Draggable And Resizable" on
+    `#/components/dialogs/examples`, plus the markdown-navigator window (`#/components/markdown-navigator/examples`
+    → scroll to the **Service** demo → `Open`), which reuses the same class and fails/passes identically.
+- **`mat-tab-nav-bar` now requires `[tabPanel]`** plus a `<mat-tab-nav-panel #tabPanel>`; a missing panel is a
+  _runtime_ error, not a compile error, so click Overview/API/Examples on at least two component pages.
+- **Form fields**: legacy/standard appearances and `floatLabel="never"` are gone; the search input defaults to
+  MDC `fill`. Verify the grey filled background plus that the clear (`cancel`) suffix icon appears on input and
+  both empties the field and hides itself.
+- **Slider** is now `<mat-slider discrete><input matSliderThumb>`. Drag with `left_mouse_down` → move → screenshot
+  _while still held_ to catch the value bubble, then release; also click the thumb and press `Right`. The focus
+  highlight moved off Material's `.mat-focused` onto the app's own `.td-dynamic-slider-focused`.
+- **Trailing icons** use `<mat-icon iconPositionEnd>`; zoom in to confirm the icon renders _after_ the label
+  (toolbar version selector, home "Get Started").
 
 ## ECharts input-binding checks
 
