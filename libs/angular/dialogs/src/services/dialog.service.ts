@@ -197,7 +197,10 @@ export class TdDialogService {
     const CDK_OVERLAY_CONTAINER_SELECTOR = '.cdk-overlay-container';
 
     matDialogRef.afterOpened().subscribe(() => {
-      const dialogElement: HTMLElement = getDialogElement(matDialogRef);
+      const dialogElement: HTMLElement = getDialogElement(
+        this._document,
+        matDialogRef
+      );
       const draggableElement: DragRef =
         this._dragDrop.createDrag(dialogElement);
 

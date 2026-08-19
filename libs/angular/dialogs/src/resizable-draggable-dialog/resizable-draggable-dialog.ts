@@ -66,7 +66,7 @@ export class ResizableDraggableDialog {
   }
 
   private _getDialogWrapper(): HTMLElement | null {
-    return getDialogElement(this._dialogRef).parentElement;
+    return getDialogElement(this._document, this._dialogRef).parentElement;
   }
 
   private _getViewportDimensions(): ClientRect | undefined {
@@ -126,7 +126,8 @@ export class ResizableDraggableDialog {
     // it `z-index: 7`. Handles left below that keep their resize cursors but never
     // receive `pointerdown`.
     const containerZIndex = parseInt(
-      getComputedStyle(getDialogElement(this._dialogRef)).zIndex,
+      getComputedStyle(getDialogElement(this._document, this._dialogRef))
+        .zIndex,
       10
     );
     return Number.isNaN(containerZIndex) ? 1 : containerZIndex + 1;
