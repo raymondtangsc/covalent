@@ -4,6 +4,7 @@
   "projectType": "library",
   "sourceRoot": "libs/angular-text-editor/src",
   "prefix": "covalent",
+  "tags": [],
   "targets": {
     "build": {
       "executor": "@nx/angular:package",
@@ -41,6 +42,5 @@
         ]
       }
     }
-  },
-  "tags": []
+  }
 }

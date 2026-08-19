@@ -127,6 +127,9 @@ export class TdFileUploadComponent implements ControlValueAccessor {
    * cancel?: function
    * Event emitted when cancel button is clicked.
    */
+  // Renaming this output would be a breaking change for consumers of
+  // @covalent/core/file, so the native-event-name rule is waived here.
+  // eslint-disable-next-line @angular-eslint/no-output-native
   @Output() cancel: EventEmitter<void> = new EventEmitter<void>();
 
   constructor(private _changeDetectorRef: ChangeDetectorRef) {}

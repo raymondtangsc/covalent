@@ -4,6 +4,7 @@
   "projectType": "library",
   "sourceRoot": "libs/angular-highlight/src",
   "prefix": "covalent",
+  "tags": [],
   "targets": {
     "build": {
       "executor": "@nx/angular:package",
@@ -42,6 +43,5 @@
         ]
       }
     }
-  },
-  "tags": []
+  }
 }

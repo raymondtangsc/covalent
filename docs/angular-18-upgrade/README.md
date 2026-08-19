@@ -54,7 +54,8 @@ though the dependency is no longer in the tree.
 ## Stage logs
 
 One document per major, with the breaking changes actually hit and the verification run:
-[`14-to-15.md`](./14-to-15.md), [`15-to-16.md`](./15-to-16.md), [`16-to-17.md`](./16-to-17.md).
+[`14-to-15.md`](./14-to-15.md), [`15-to-16.md`](./15-to-16.md), [`16-to-17.md`](./16-to-17.md),
+[`17-to-18.md`](./17-to-18.md).
 
 ## 2. Baseline coverage (`apps/docs-app-visual`)
 

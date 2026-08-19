@@ -4,6 +4,7 @@
   "projectType": "application",
   "sourceRoot": "apps/docs-app/src",
   "prefix": "covalent",
+  "tags": [],
   "targets": {
     "build": {
       "executor": "@angular-builders/custom-webpack:browser",
@@ -124,6 +125,5 @@
         "jestConfig": "apps/docs-app/jest.config.js"
       }
     }
-  },
-  "tags": []
+  }
 }

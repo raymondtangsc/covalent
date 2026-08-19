@@ -4,6 +4,7 @@
   "projectType": "library",
   "sourceRoot": "libs/angular-echarts/src",
   "prefix": "covalent",
+  "tags": [],
   "targets": {
     "build": {
       "executor": "@nx/angular:package",
@@ -37,10 +38,10 @@
       "executor": "@nx/eslint:lint",
       "options": {
         "lintFilePatterns": [
-          "libs/angular-echarts/src/**/*.ts",
-          "libs/angular-echarts/src/**/*.html",
-          "libs/angular-echarts/bar/**/*.ts",
-          "libs/angular-echarts/bar/**/*.html"
+          "{projectRoot}/src/**/*.ts",
+          "{projectRoot}/src/**/*.html",
+          "{projectRoot}/bar/**/*.ts",
+          "{projectRoot}/bar/**/*.html"
         ]
       }
     },
@@ -54,6 +55,5 @@
         ]
       }
     }
-  },
-  "tags": []
+  }
 }

@@ -13,11 +13,11 @@
 // Plus imports for other components in your app.
 
 // Custom typography
-$custom-typography: mat.define-typography-config(
-  $button: mat.define-typography-level(14px, 14px, 400),
+$custom-typography: mat.m2-define-typography-config(
+  $button: mat.m2-define-typography-level(14px, 14px, 400),
 );
-$custom-toolbar-typography: mat.define-typography-config(
-  $headline-6: mat.define-typography-level(20px, 32px, 400),
+$custom-toolbar-typography: mat.m2-define-typography-config(
+  $headline-6: mat.m2-define-typography-level(20px, 32px, 400),
 );
 
 // Include the base styles for Angular Material core. We include this here so that you only
@@ -59,14 +59,14 @@ $mat-font-url: './';
 // Define the palettes for your theme using the Material Design palettes available in palette.scss
 // (imported above). For each palette, you can optionally specify a default, lighter, and darker
 // hue.
-$primary: mat.define-palette($td-slate, 700, 100, 900);
-$accent: mat.define-palette($td-teal, 800, 200, 900);
+$primary: mat.m2-define-palette($td-slate, 700, 100, 900);
+$accent: mat.m2-define-palette($td-teal, 800, 200, 900);
 
 // The warn palette is optional (defaults to red).
-$warn: mat.define-palette($mat-red, 600, 200, 900);
+$warn: mat.m2-define-palette($mat-red, 600, 200, 900);
 
 // Create the theme object (a Sass map containing all of the palettes).
-$theme: mat.define-light-theme(
+$theme: mat.m2-define-light-theme(
   (
     color: (
       primary: $primary,
@@ -94,10 +94,10 @@ $theme: mat.define-light-theme(
 
 // Alt theme
 .theme-alt {
-  $primary-alt: mat.define-palette($td-orange, 800, 200, 900);
-  $accent-alt: mat.define-palette($td-slate, 700, 100, 900);
-  $warn-alt: mat.define-palette($mat-red, 600, 200, 900);
-  $theme-alt: mat.define-light-theme(
+  $primary-alt: mat.m2-define-palette($td-orange, 800, 200, 900);
+  $accent-alt: mat.m2-define-palette($td-slate, 700, 100, 900);
+  $warn-alt: mat.m2-define-palette($mat-red, 600, 200, 900);
+  $theme-alt: mat.m2-define-light-theme(
     (
       color: (
         primary: $primary-alt,
@@ -136,10 +136,10 @@ body .mat-mdc-card {
 
 // Dark theme
 .theme-dark {
-  $primary-dark: mat.define-palette($td-slate, 800, 200, 900);
-  $accent-dark: mat.define-palette($td-orange, 800, 200, 900);
-  $warn-dark: mat.define-palette($mat-red, 600, 200, 900);
-  $theme-dark: mat.define-dark-theme(
+  $primary-dark: mat.m2-define-palette($td-slate, 800, 200, 900);
+  $accent-dark: mat.m2-define-palette($td-orange, 800, 200, 900);
+  $warn-dark: mat.m2-define-palette($mat-red, 600, 200, 900);
+  $theme-dark: mat.m2-define-dark-theme(
     (
       color: (
         primary: $primary-dark,
@@ -181,10 +181,10 @@ body .mat-mdc-card {
 
 // Subpage themes
 .theme-docs {
-  $primary-docs: mat.define-palette($mat-deep-purple, 700);
-  $accent-docs: mat.define-palette($mat-cyan, A400);
-  $warn-docs: mat.define-palette($mat-red, 600);
-  $theme-docs: mat.define-light-theme(
+  $primary-docs: mat.m2-define-palette($mat-deep-purple, 700);
+  $accent-docs: mat.m2-define-palette($mat-cyan, A400);
+  $warn-docs: mat.m2-define-palette($mat-red, 600);
+  $theme-docs: mat.m2-define-light-theme(
     (
       color: (
         primary: $primary-docs,
@@ -216,11 +216,11 @@ body .mat-mdc-card {
 
 // Custom theme examples
 .blue-orange {
-  $primary2: mat.define-palette($mat-blue, 700);
-  $accent2: mat.define-palette($mat-orange, 800);
-  $warn2: mat.define-palette($mat-red, 600);
+  $primary2: mat.m2-define-palette($mat-blue, 700);
+  $accent2: mat.m2-define-palette($mat-orange, 800);
+  $warn2: mat.m2-define-palette($mat-red, 600);
 
-  $blue-orange: mat.define-light-theme(
+  $blue-orange: mat.m2-define-light-theme(
     (
       color: (
         primary: $primary2,
@@ -235,11 +235,11 @@ body .mat-mdc-card {
 }
 
 .blue-grey-deep-orange {
-  $primary3: mat.define-palette($mat-blue-grey, 700);
-  $accent3: mat.define-palette($mat-deep-orange);
-  $warn3: mat.define-palette($mat-red, 600);
+  $primary3: mat.m2-define-palette($mat-blue-grey, 700);
+  $accent3: mat.m2-define-palette($mat-deep-orange);
+  $warn3: mat.m2-define-palette($mat-red, 600);
 
-  $blue-grey-deep-orange: mat.define-light-theme(
+  $blue-grey-deep-orange: mat.m2-define-light-theme(
     (
       color: (
         primary: $primary3,

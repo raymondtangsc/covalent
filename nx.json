@@ -1,17 +1,6 @@
 {
-  "affected": {
-    "defaultBase": "main"
-  },
   "cli": {
     "packageManager": "npm"
-  },
-  "targetDependencies": {
-    "build": [
-      {
-        "target": "build",
-        "projects": "dependencies"
-      }
-    ]
   },
   "generators": {
     "@nx/angular:application": {
@@ -43,6 +32,7 @@
   },
   "targetDefaults": {
     "build": {
+      "dependsOn": ["^build"],
       "inputs": ["production", "^production"],
       "cache": true
     },
@@ -52,10 +42,6 @@
     },
     "e2e": {
       "inputs": ["default", "^production"],
-      "cache": true
-    },
-    "lint": {
-      "inputs": ["default", "{workspaceRoot}/.eslintrc.json"],
       "cache": true
     },
     "@nx/jest:jest": {
@@ -70,7 +56,13 @@
           "codeCoverage": true
         }
       }
+    },
+    "@nx/eslint:lint": {
+      "inputs": ["default", "{workspaceRoot}/.eslintrc.json"],
+      "cache": true
     }
   },
-  "nxCloudAccessToken": "NDIyNTBmNmItZGQyMy00ODRhLWE5NWItZWVjMTFlN2Y0NzhifHJlYWQtd3JpdGU="
+  "nxCloudAccessToken": "NDIyNTBmNmItZGQyMy00ODRhLWE5NWItZWVjMTFlN2Y0NzhifHJlYWQtd3JpdGU=",
+  "useInferencePlugins": false,
+  "defaultBase": "main"
 }

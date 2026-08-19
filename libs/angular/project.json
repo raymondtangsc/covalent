@@ -4,6 +4,7 @@
   "projectType": "library",
   "sourceRoot": "libs/angular/src",
   "prefix": "covalent",
+  "tags": [],
   "targets": {
     "build": {
       "executor": "@nx/angular:package",
@@ -45,36 +46,36 @@
       "executor": "@nx/eslint:lint",
       "options": {
         "lintFilePatterns": [
-          "libs/angular/src/**/*.ts",
-          "libs/angular/src/**/*.html",
-          "libs/angular/breadcrumbs/**/*.ts",
-          "libs/angular/breadcrumbs/**/*.html",
-          "libs/angular/common/**/*.ts",
-          "libs/angular/common/**/*.html",
-          "libs/angular/dynamic-menu/**/*.ts",
-          "libs/angular/dynamic-menu/**/*.html",
-          "libs/angular/file/**/*.ts",
-          "libs/angular/file/**/*.html",
-          "libs/angular/json-formatter/**/*.ts",
-          "libs/angular/json-formatter/**/*.html",
-          "libs/angular/menu/**/*.ts",
-          "libs/angular/menu/**/*.html",
-          "libs/angular/message/**/*.ts",
-          "libs/angular/message/**/*.html",
-          "libs/angular/search/**/*.ts",
-          "libs/angular/search/**/*.html",
-          "libs/angular/side-sheet/**/*.ts",
-          "libs/angular/side-sheet/**/*.html",
-          "libs/angular/user-profile/**/*.ts",
-          "libs/angular/user-profile/**/*.html",
-          "libs/angular/common/**/*.ts",
-          "libs/angular/common/**/*.html",
-          "libs/angular/dialogs/**/*.ts",
-          "libs/angular/dialogs/**/*.html",
-          "libs/angular/common/**/*.ts",
-          "libs/angular/common/**/*.html",
-          "libs/angular/layout/**/*.ts",
-          "libs/angular/layout/**/*.html"
+          "{projectRoot}/src/**/*.ts",
+          "{projectRoot}/src/**/*.html",
+          "{projectRoot}/breadcrumbs/**/*.ts",
+          "{projectRoot}/breadcrumbs/**/*.html",
+          "{projectRoot}/common/**/*.ts",
+          "{projectRoot}/common/**/*.html",
+          "{projectRoot}/dynamic-menu/**/*.ts",
+          "{projectRoot}/dynamic-menu/**/*.html",
+          "{projectRoot}/file/**/*.ts",
+          "{projectRoot}/file/**/*.html",
+          "{projectRoot}/json-formatter/**/*.ts",
+          "{projectRoot}/json-formatter/**/*.html",
+          "{projectRoot}/menu/**/*.ts",
+          "{projectRoot}/menu/**/*.html",
+          "{projectRoot}/message/**/*.ts",
+          "{projectRoot}/message/**/*.html",
+          "{projectRoot}/search/**/*.ts",
+          "{projectRoot}/search/**/*.html",
+          "{projectRoot}/side-sheet/**/*.ts",
+          "{projectRoot}/side-sheet/**/*.html",
+          "{projectRoot}/user-profile/**/*.ts",
+          "{projectRoot}/user-profile/**/*.html",
+          "{projectRoot}/common/**/*.ts",
+          "{projectRoot}/common/**/*.html",
+          "{projectRoot}/dialogs/**/*.ts",
+          "{projectRoot}/dialogs/**/*.html",
+          "{projectRoot}/common/**/*.ts",
+          "{projectRoot}/common/**/*.html",
+          "{projectRoot}/layout/**/*.ts",
+          "{projectRoot}/layout/**/*.html"
         ]
       }
     },
@@ -88,6 +89,5 @@
         ]
       }
     }
-  },
-  "tags": []
+  }
 }
